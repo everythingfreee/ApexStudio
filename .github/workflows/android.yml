@@ -16,7 +16,7 @@ jobs:
       - name: Set environment variables
         run: |
           echo "date_today=$(date +'%Y-%m-%d')" >> $GITHUB_ENV
-          echo "repository_name=AEE" >> $GITHUB_ENV
+          echo "repository_name=ApS" >> $GITHUB_ENV
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4

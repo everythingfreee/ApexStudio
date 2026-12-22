@@ -10,9 +10,9 @@
     <string name="delete">"Sil"</string>
     <string name="delete_question">"%s silinsin mi?"</string>
     <string name="documentation">"Dokümantasyon"</string>
-    <string name="documentation_summary">"AEE dokümentasyonuna göz at"</string>
+    <string name="documentation_summary">"ApS dokümentasyonuna göz at"</string>
     <string name="donations">"Bağışlar"</string>
-    <string name="donations_summary">"AEE gelişimine destek ver"</string>
+    <string name="donations_summary">"ApS gelişimine destek ver"</string>
     <string name="export">"Dışa Aktar"</string>
     <string name="export_question">"Cihaz depolamasına dışa aktarılsın mı?"</string>
     <string name="export_complete_message">"Seçilmiş kaynak başarıyla '%s' dizinine çıkarıldı"</string>
@@ -22,15 +22,15 @@
     <string name="install_question">"%s yüklensin mi?"</string>
     <string name="installing">"%s yükleniyor"</string>
     <string name="invite_friends">"Arkadaşlarınızı Davet Edin"</string>
-    <string name="invite_friends_Summary">"AEE'yi denemek üzere arkadaşlarınızı davet edin"</string>
+    <string name="invite_friends_Summary">"ApS'yi denemek üzere arkadaşlarınızı davet edin"</string>
     <string name="last_modified">"Son Değişiklik: %s"</string>
     <string name="open_as_text">"Düz metin olarak aç"</string>
     <string name="permission_denied_message">"Cihaz depolamasına erişime izin reddedildi"</string>
     <string name="preparing_apk">"%s APK hazırlanıyor"</string>
-    <string name="press_back">"APK Explorer'den çıkmak için tekrar geri butonuna basın"</string>
+    <string name="press_back">"ApexStudio'den çıkmak için tekrar geri butonuna basın"</string>
     <string name="projects">"Projeler"</string>
-    <string name="rate_us">"AEE'yi derecelendirin"</string>
-    <string name="rate_us_Summary">"Google Play'da AEE'yi Derecelendirin ve/veya görüşlerinizi yazın "</string>
+    <string name="rate_us">"ApS'yi derecelendirin"</string>
+    <string name="rate_us_Summary">"Google Play'da ApS'yi Derecelendirin ve/veya görüşlerinizi yazın "</string>
     <string name="replace">"Değiştir"</string>
     <string name="replace_question">"%s'i şununla değiştir"</string>
     <string name="report_issue">"Sorun Bildir"</string>
@@ -46,21 +46,21 @@
     <string name="signing">"%s imzalanıyor"</string>
     <string name="size">"Boyut: %s"</string>
     <string name="source_code">"Kaynak Kodu"</string>
-    <string name="source_code_summary">"AEE kaynak kodunu gör"</string>
-    <string name="split_apk_installer">"AEE Çoklu APK Yükleyici"</string>
+    <string name="source_code_summary">"ApS kaynak kodunu gör"</string>
+    <string name="split_apk_installer">"ApS Çoklu APK Yükleyici"</string>
     <string name="support_group">"Destek Grubu"</string>
-    <string name="support_group_summary">"AEE destek grubuna katıl"</string>
+    <string name="support_group_summary">"ApS destek grubuna katıl"</string>
     <string name="system">"Sistem"</string>
-    <string name="unknown_file_message">"AEE %s türü dosyaları henüz işleyemiyor. Bu formatı biliyorsanız, indirerek başka bir yazılımla işleyebilirsiniz, veya metin dosyası olarak açmayı deneyebilirsiniz?"</string>
+    <string name="unknown_file_message">"ApS %s türü dosyaları henüz işleyemiyor. Bu formatı biliyorsanız, indirerek başka bir yazılımla işleyebilirsiniz, veya metin dosyası olarak açmayı deneyebilirsiniz?"</string>
     <string name="unsupported_file">"Desteklenmeyen dosya"</string>
-    <string name="unsupported_file_arsc">"AEE tarafından okunması olanaksız 'resources.arsc' seçtiniz.
+    <string name="unsupported_file_arsc">"ApS tarafından okunması olanaksız 'resources.arsc' seçtiniz.
 
         resources.arcs nedir?
         resources.arsc bir uygulamanın, integer, boolean, string gibi ayar değerlerini veya UI layouts gibi daha karmaşık diğer kaynaklara referansları, içeren bir kaynaktır.
 
         resources.arsc nasıl okunur?
         resources.arsc'yi okunabilir formata dönüştürmek için, Apktool veya Android Asset Packaging Tool (AAPT) gibi araçlar kullanılmalıdır."</string>
-    <string name="unsupported_file_dex">"Bir 'DEX' (.dex) dosyası seçtiniz. AEE ne yazık ki bunu okuyamıyor.
+    <string name="unsupported_file_dex">"Bir 'DEX' (.dex) dosyası seçtiniz. ApS ne yazık ki bunu okuyamıyor.
 
         DEX dosyası nedir?
         Dex dosyası Android Runtime tarafından illetilen kodu içerir. Her APK'nin, uygulamada kullanılan klas ve metotları gösteren bir 'classes.dex' dosyası vardır. Esasen, kodda kullanılan her türlü aktivite, object veya fragment, bir Dex dosyası içine baytlar haline getirilir, ve bu bir Android uygulaması gibi işletilebilir.
@@ -79,7 +79,7 @@
     <string name="signing_default">"Varsayılan Anahtar ile imzala"</string>
     <string name="signing_question">"'%s'i yeni olarak kullan"</string>
     <string name="signing_title">"APK İmzalama"</string>
-    <string name="apk_installer">"AEE APK Yükleyici"</string>
+    <string name="apk_installer">"ApS APK Yükleyici"</string>
     <string name="bundle_install_question">"'%s' uygulama paketini yüklemek istediğinizden emin misiniz?"</string>
     <string name="export_project_question">"Bu proje dosyasını bellekte bir kopyasını almak istiyor musunuz?"</string>
     <string name="export_project_replace">"'%s' zaten var! Üstüne yazılsın mı?"</string>
@@ -88,13 +88,13 @@
     <string name="exporting">"%s Dışa aktarılıyor"</string>
     <string name="got_it">"Anladım"</string>
     <string name="install_storage">"Depolamadan yükle"</string>
-    <string name="installer_message">"AEE Bölünmüş APK yükleyicisi, normal APK'leri, bölünmüş APK'leri ve ayrıca \"xapk\", \"apks\" ve \"apkm\" Uygulama paketlerini işleyecektir. Bir kurulumu başlatmak için, bir sonraki ekrandan kurulum dosyasını/dosyalarını seçin ve ekrandaki talimatları izleyin."</string>
+    <string name="installer_message">"ApS Bölünmüş APK yükleyicisi, normal APK'leri, bölünmüş APK'leri ve ayrıca \"xapk\", \"apks\" ve \"apkm\" Uygulama paketlerini işleyecektir. Bir kurulumu başlatmak için, bir sonraki ekrandan kurulum dosyasını/dosyalarını seçin ve ekrandaki talimatları izleyin."</string>
     <string name="installation_cancel_message">"Yükleme işlemi iptal edilsin mi?"</string>
     <string name="name_empty">"İsim boş bırakılamaz! İptal ediliyor…"</string>
     <string name="ok">"Tamam"</string>
     <string name="preparing_bundle_install">"Yükleme işlemi için '%s' hazırlanıyor…"</string>
     <string name="select_apk">"Çoklu APK'leri seç"</string>
-    <string name="signature_warning">"İmza uyuşmazlığı nedeniyle yükleme hatasını önlemek için, AEE imzalı bir APK/Uygulama paketi yüklemeden önce uygulamanın eski sürümünü (varsa) kaldırmak önemlidir."</string>
+    <string name="signature_warning">"İmza uyuşmazlığı nedeniyle yükleme hatasını önlemek için, ApS imzalı bir APK/Uygulama paketi yüklemeden önce uygulamanın eski sürümünü (varsa) kaldırmak önemlidir."</string>
     <string name="wrong_extension">"Lütfen %s uzantılı bir dosya seçin"</string>
     <string name="yes">"Evet"</string>
     <string name="apk_corrupted">"APK dosyası(ları) bozuldu. İptal ediliyor…"</string>
@@ -110,7 +110,7 @@
     <string name="sort_by_id">"Paket adı"</string>
     <string name="sort_order">"A-Z"</string>
     <string name="clear_cache">"Önbelleği temizle"</string>
-    <string name="clear_cache_summary">"AEE'nin iç ayarlarını sil"</string>
+    <string name="clear_cache_summary">"ApS'nin iç ayarlarını sil"</string>
     <string name="export_options">"Dışa Aktarmada (APK'lar)"</string>
     <string name="installer_action">"APK yüklenirken"</string>
     <string name="project_exist_action">"Projeden Çıkldığında"</string>
@@ -122,7 +122,7 @@
     <string name="sign_apk_default">"Varsayılan anahtar"</string>
     <string name="sign_apk_with">"APK'lar'ı ile imzala"</string>
     <string name="file_path_error">"Harici Dosya Yöneticisinden dosya yolu alınamadı"</string>
-    <string name="text_editor">"AEE Metin Düzenleyici"</string>
+    <string name="text_editor">"ApS Metin Düzenleyici"</string>
     <string name="discard">"Yoksay"</string>
     <string name="discard_message">"Değişikliklerden vazgeç?"</string>
     <string name="language">"Dil"</string>
@@ -212,7 +212,7 @@
     <string name="sort_files">"Dosyaları sırala"</string>
     <string name="sort_time">"Eskiden yeniye"</string>
     <string name="x509_certificate_invalid">"Seçilen X509Certificate geçerli değil."</string>
-    <string name="x509_certificate_requirement_message">"APK dosyalarını özel bir anahtarla imzalamak için AEE, aynı pk8 özel anahtarından dışa aktarılan X509 Sertifikasına da ihtiyaç duyar. Daha fazla bilgi için lütfen Belgeleme sayfasına bakın."</string>
+    <string name="x509_certificate_requirement_message">"APK dosyalarını özel bir anahtarla imzalamak için ApS, aynı pk8 özel anahtarından dışa aktarılan X509 Sertifikasına da ihtiyaç duyar. Daha fazla bilgi için lütfen Belgeleme sayfasına bakın."</string>
     <string name="res_add_new">"Yeni değer ekle"</string>
     <string name="res_choose_new">"%s için yeni değer seçin"</string>
     <string name="xml_editor_res_title">"Bu kaynağı değiştirin:"</string>

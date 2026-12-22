@@ -11,9 +11,9 @@
     <string name="delete">"删除"</string>
     <string name="delete_question">"是否删除 %s ？"</string>
     <string name="documentation">"帮助文档"</string>
-    <string name="documentation_summary">"查看AEE使用文档"</string>
+    <string name="documentation_summary">"查看ApS使用文档"</string>
     <string name="donations">"捐赠"</string>
-    <string name="donations_summary">"支持AEE的发展"</string>
+    <string name="donations_summary">"支持ApS的发展"</string>
     <string name="export">"导出"</string>
     <string name="export_question">"是否导出到设备存储？"</string>
     <string name="export_complete_message">"所选资源已成功导出为 “%s” ！"</string>
@@ -23,15 +23,15 @@
     <string name="install_question">"是否安装 %s？"</string>
     <string name="installing">"正在安装 %s …"</string>
     <string name="invite_friends">"分享本应用"</string>
-    <string name="invite_friends_Summary">"邀请其他人使用AEE"</string>
+    <string name="invite_friends_Summary">"邀请其他人使用ApS"</string>
     <string name="last_modified">"最后修改：%s"</string>
     <string name="open_as_text">"打开为文本"</string>
     <string name="permission_denied_message">"存储权限被拒绝！"</string>
     <string name="preparing_apk">"正在准备 %s 应用 …"</string>
     <string name="press_back">"再按一次返回按钮退出应用"</string>
     <string name="projects">"项目"</string>
-    <string name="rate_us">"评价AEE"</string>
-    <string name="rate_us_Summary">"在Google Play中评价AEE"</string>
+    <string name="rate_us">"评价ApS"</string>
+    <string name="rate_us_Summary">"在Google Play中评价ApS"</string>
     <string name="replace">"替换"</string>
     <string name="replace_question">"替换 %s"</string>
     <string name="report_issue">"反馈问题"</string>
@@ -47,21 +47,21 @@
     <string name="signing">"正在签名 %s…"</string>
     <string name="size">"大小：%s"</string>
     <string name="source_code">"源代码"</string>
-    <string name="source_code_summary">"查看AEE源代码"</string>
-    <string name="split_apk_installer">"AEE Split APK 安装器"</string>
+    <string name="source_code_summary">"查看ApS源代码"</string>
+    <string name="split_apk_installer">"ApS Split APK 安装器"</string>
     <string name="support_group">"交流群组"</string>
-    <string name="support_group_summary">"加入AEE交流群组"</string>
+    <string name="support_group_summary">"加入ApS交流群组"</string>
     <string name="system">"系统应用"</string>
-    <string name="unknown_file_message">"Aee无法处理'%s'。如果您知道如何打开此文件格式，则可以将此文件导出到设备存储中，并使用支持的第三方应用进行编辑，或者以文本格式打开"</string>
+    <string name="unknown_file_message">"ApS无法处理'%s'。如果您知道如何打开此文件格式，则可以将此文件导出到设备存储中，并使用支持的第三方应用进行编辑，或者以文本格式打开"</string>
     <string name="unsupported_file">"不支持的文件"</string>
-    <string name="unsupported_file_arsc">"你选择了'Resources.arsc'，但AEE暂不支持此文件
+    <string name="unsupported_file_arsc">"你选择了'Resources.arsc'，但ApS暂不支持此文件
 
         什么是resources.arsc？
         Resources.arsc是包含应用配置特定值的二进制资源文件，例如整数，布尔值和字符串，以及对更复杂的资源的引用，如UI布局等
 
         如何打开resource.arsc？
         您可以使用APKTOOL或Android Asset Packaging Tool（AAPT）等工具反编译资源以便于查看和修改"</string>
-    <string name="unsupported_file_dex">"你选择了dex（.dex）文件，但AEE暂不支持打开此类型的文件
+    <string name="unsupported_file_dex">"你选择了dex（.dex）文件，但ApS暂不支持打开此类型的文件
 
         什么是DEX文件？
         DEX文件包含应用运行时执行的代码。每个APK都应具有\“classes.dex\”文件，它引用应用中的任何类或方法。基本上，代码库中的任何活动，对象或片段都可以被转换为Dex中的代码
@@ -80,7 +80,7 @@
     <string name="signing_default">"使用默认密钥签名"</string>
     <string name="signing_question">"使用 '%s' 作为新"</string>
     <string name="signing_title">"应用签名"</string>
-    <string name="apk_installer">"AEE APK 安装器"</string>
+    <string name="apk_installer">"ApS APK 安装器"</string>
     <string name="bundle_install_question">"是否安装拆分应用 '%s' ？"</string>
     <string name="export_project_question">"是否将此项目文件夹导出到设备存储？"</string>
     <string name="export_project_replace">"'%s' 已存在！是否替换？"</string>
@@ -89,13 +89,13 @@
     <string name="exporting">"正在导出 %s…"</string>
     <string name="got_it">"确定"</string>
     <string name="install_storage">"从内部存储安装"</string>
-    <string name="installer_message">"AEE Split APK 安装器将自动处理APKS, 例如 'xapk\, 'apks' 和 'apkm'。 安装方式：在下一页中选择需要安装的apk，然后按照屏幕上的提示进行操作即可"</string>
+    <string name="installer_message">"ApS Split APK 安装器将自动处理APKS, 例如 'xapk\, 'apks' 和 'apkm'。 安装方式：在下一页中选择需要安装的apk，然后按照屏幕上的提示进行操作即可"</string>
     <string name="installation_cancel_message">"是否取消此次安装？"</string>
     <string name="name_empty">"名称不应为空! 已终止"</string>
     <string name="ok">"确定"</string>
     <string name="preparing_bundle_install">"正准备安装 '%s' …"</string>
     <string name="select_apk">"选择可拆分 APK"</string>
-    <string name="signature_warning">"注意：在安装使用AEE签名的应用前，请卸载旧版本的应用（如果有），以避免由于签名冲突而导致安装失败！"</string>
+    <string name="signature_warning">"注意：在安装使用ApS签名的应用前，请卸载旧版本的应用（如果有），以避免由于签名冲突而导致安装失败！"</string>
     <string name="wrong_extension">"请选择一个后缀名为 %s 的文件"</string>
     <string name="yes">"确定"</string>
     <string name="apk_corrupted">"APK 文件损坏! 终止安装"</string>
@@ -111,7 +111,7 @@
     <string name="sort_by_id">"应用 ID"</string>
     <string name="sort_order">"A-Z"</string>
     <string name="clear_cache">"清除缓存"</string>
-    <string name="clear_cache_summary">"重置AEE设置"</string>
+    <string name="clear_cache_summary">"重置ApS设置"</string>
     <string name="export_options">"对于即将导出的应用"</string>
     <string name="installer_action">"对于即将安装的应用"</string>
     <string name="project_exist_action">"保存项目"</string>
@@ -123,7 +123,7 @@
     <string name="sign_apk_default">"默认签名"</string>
     <string name="sign_apk_with">"配置应用签名"</string>
     <string name="file_path_error">"无法从外部文件管理器获取文件路径！"</string>
-    <string name="text_editor">"AEE文本编辑器"</string>
+    <string name="text_editor">"ApS文本编辑器"</string>
     <string name="discard">"放弃"</string>
     <string name="discard_message">"是否放弃对此文件的更改？"</string>
     <string name="language">"语言"</string>

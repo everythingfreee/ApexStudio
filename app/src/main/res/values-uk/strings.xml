@@ -10,9 +10,9 @@
     <string name="delete">"Видалити"</string>
     <string name="delete_question">"Видалити %s?"</string>
     <string name="documentation">"Документація"</string>
-    <string name="documentation_summary">"Перевірити документацію AEE"</string>
+    <string name="documentation_summary">"Перевірити документацію ApS"</string>
     <string name="donations">"Пожертва"</string>
-    <string name="donations_summary">"Підтримати розробку AEE"</string>
+    <string name="donations_summary">"Підтримати розробку ApS"</string>
     <string name="export">"Експорт"</string>
     <string name="export_question">"Експортувати в пам’ять пристрою?"</string>
     <string name="export_complete_message">"Вибраний ресурс успішно експортовано в «%s»"</string>
@@ -22,15 +22,15 @@
     <string name="install_question">"Встановити %s?"</string>
     <string name="installing">"Встановлення %s…"</string>
     <string name="invite_friends">"Запросити друзів"</string>
-    <string name="invite_friends_Summary">"Порекомендувати друзям спробувати AEE"</string>
+    <string name="invite_friends_Summary">"Порекомендувати друзям спробувати ApS"</string>
     <string name="last_modified">"Остання зміна: %s"</string>
     <string name="open_as_text">"Відкрити як текст"</string>
     <string name="permission_denied_message">"Відмовлено в доступі до пам’яті пристрою"</string>
     <string name="preparing_apk">"Підготовка %s APK…"</string>
-    <string name="press_back">"Натисніть кнопку «Назад» ще раз, щоб закрити APK Explorer"</string>
+    <string name="press_back">"Натисніть кнопку «Назад» ще раз, щоб закрити ApexStudio"</string>
     <string name="projects">"Проєкти"</string>
-    <string name="rate_us">"Оцінити AEE"</string>
-    <string name="rate_us_Summary">"Оцінка або/та відгук AEE в Google Play"</string>
+    <string name="rate_us">"Оцінити ApS"</string>
+    <string name="rate_us_Summary">"Оцінка або/та відгук ApS в Google Play"</string>
     <string name="replace">"Замінити"</string>
     <string name="replace_question">"Замінити %s на"</string>
     <string name="report_issue">"Повідомити про помилку"</string>
@@ -46,21 +46,21 @@
     <string name="signing">"Підписання «%s»…"</string>
     <string name="size">"Розмір: %s"</string>
     <string name="source_code">"Вихідний код"</string>
-    <string name="source_code_summary">"Перевірити вихідний код AEE"</string>
-    <string name="split_apk_installer">"Інсталятор Split APK AEE"</string>
+    <string name="source_code_summary">"Перевірити вихідний код ApS"</string>
+    <string name="split_apk_installer">"Інсталятор Split APK ApS"</string>
     <string name="support_group">"Група підтримки"</string>
-    <string name="support_group_summary">"Приєднатися до група підтримки AEE"</string>
+    <string name="support_group_summary">"Приєднатися до група підтримки ApS"</string>
     <string name="system">"Системні"</string>
-    <string name="unknown_file_message">"AEE не обробляє \"%s\" на даний момент.  Якщо вам відомий цей формат файлу, ви можете експортувати його в пам’ять пристрою та спробувати відредагувати за допомогою підтримуваної сторонньої програми. Спробувати відкрити його як текстовий файл?"</string>
+    <string name="unknown_file_message">"ApS не обробляє \"%s\" на даний момент.  Якщо вам відомий цей формат файлу, ви можете експортувати його в пам’ять пристрою та спробувати відредагувати за допомогою підтримуваної сторонньої програми. Спробувати відкрити його як текстовий файл?"</string>
     <string name="unsupported_file">"Непідтримуваний файл"</string>
-    <string name="unsupported_file_arsc">"Ви вибрали «resources.arsc», який, на жаль, AEE не може прочитати.
+    <string name="unsupported_file_arsc">"Ви вибрали «resources.arsc», який, на жаль, ApS не може прочитати.
 
         Що таке resources.arsc?
         resources.arsc — це двійковий файл ресурсів, що містить специфічні для конфігурації значення програми, такі як цілі числа, логічні значення та рядки, а також посилання на більш складні ресурси, як-от макети інтерфейсу користувача.
 
         Як читати resources.arsc?
         Такі інструменти, як Apktool або Android Asset Packaging Tool (AAPT), слід використовувати для друку вмісту resources.arsc у зручному для читання форматі."</string>
-    <string name="unsupported_file_dex">"Ви обрали файл \"DEX\" (.dex), який, на жаль, AEE не може прочитати.
+    <string name="unsupported_file_dex">"Ви обрали файл \"DEX\" (.dex), який, на жаль, ApS не може прочитати.
 
         Що таке файл DEX?
         Файл Dex містить код, який остаточно виконує Android Runtime. Кожний файл .apk повинен мати файл «classes.dex», який містить посилання на будь-які класи або методи, що використовуються в програмі. По суті, будь-які дії, об’єкти чи фрагменти, що використовуються в базі коду, будуть перетворені на байти у файлі Dex, який можна запускати як додаток для Android.
@@ -79,7 +79,7 @@
     <string name="signing_default">"Підписати ключем за замовчуванням"</string>
     <string name="signing_question">"Використайте \"%s\" як новий"</string>
     <string name="signing_title">"Підписання APK"</string>
-    <string name="apk_installer">"Інсталятор AEE APK"</string>
+    <string name="apk_installer">"Інсталятор ApS APK"</string>
     <string name="bundle_install_question">"Ви впевнені, що хочете встановити набір додатків \"%s\"?"</string>
     <string name="export_project_question">"Зробити копію цієї папки проєкту в пам’ять пристрою?"</string>
     <string name="export_project_replace">"'%s' вже існує. Ви хочете його замінити?"</string>
@@ -88,13 +88,13 @@
     <string name="exporting">"Експортування %s…"</string>
     <string name="got_it">"Зрозумів"</string>
     <string name="install_storage">"Встановити з пам’яті"</string>
-    <string name="installer_message">"Інсталятор AEE Split APK оброблятиме звичайні APK, розділені APK, а також пакети програм «xapk», «apks» і «apkm».  Щоб ініціалізувати встановлення, просто виберіть файл(и) встановлення на наступному екрані та дотримуйтесь інструкцій на екрані."</string>
+    <string name="installer_message">"Інсталятор ApS Split APK оброблятиме звичайні APK, розділені APK, а також пакети програм «xapk», «apks» і «apkm».  Щоб ініціалізувати встановлення, просто виберіть файл(и) встановлення на наступному екрані та дотримуйтесь інструкцій на екрані."</string>
     <string name="installation_cancel_message">"Ви впевнені, що хочете скасувати встановлення?"</string>
     <string name="name_empty">"Поле імені не повинно бути порожнім. Переривання."</string>
     <string name="ok">"Гаразд"</string>
     <string name="preparing_bundle_install">"Підготовка «%s» до встановлення…"</string>
     <string name="select_apk">"Виберіть розділені APK"</string>
-    <string name="signature_warning">"Важливо видалити стару версію програми (якщо вона існує) перед встановленням APK/набору програм із підписом AEE, щоб уникнути збою встановлення через невідповідність підписів."</string>
+    <string name="signature_warning">"Важливо видалити стару версію програми (якщо вона існує) перед встановленням APK/набору програм із підписом ApS, щоб уникнути збою встановлення через невідповідність підписів."</string>
     <string name="wrong_extension">"Виберіть файл із розширенням %s."</string>
     <string name="yes">"Так"</string>
     <string name="apk_corrupted">"Файл(и) APK пошкоджено.  Переривання."</string>
@@ -110,7 +110,7 @@
     <string name="sort_by_id">"ID пакету"</string>
     <string name="sort_order">"А-Я"</string>
     <string name="clear_cache">"Очистити кеш"</string>
-    <string name="clear_cache_summary">"Видалити внутрішні налаштування AEE"</string>
+    <string name="clear_cache_summary">"Видалити внутрішні налаштування ApS"</string>
     <string name="export_options">"Про експорт (APK's)"</string>
     <string name="installer_action">"Про встановлення APK's"</string>
     <string name="project_exist_action">"При виході з проекту"</string>
@@ -122,7 +122,7 @@
     <string name="sign_apk_default">"Ключем за замовчуванням"</string>
     <string name="sign_apk_with">"Підписання APK за допомогою"</string>
     <string name="file_path_error">"Не вдалося отримати шлях до файлу із зовнішнього диспетчера файлів"</string>
-    <string name="text_editor">"Текстовий редактор AEE"</string>
+    <string name="text_editor">"Текстовий редактор ApS"</string>
     <string name="discard">"Скасувати"</string>
     <string name="discard_message">"Скасувати зміни, внесені до цього файлу?"</string>
     <string name="language">"Мова"</string>
@@ -178,7 +178,7 @@
     <string name="apply">"Застосувати"</string>
     <string name="batch_options">"Пакетні опції"</string>
     <string name="choose_new">"Обрати нове"</string>
-    <string name="copyright_text">"2025–2026, APK Explorer &amp; Editor"</string>
+    <string name="copyright_text">"2025–2026, ApexStudio"</string>
     <string name="delete_all">"Видалити все"</string>
     <string name="export_app_batch_question">"Експортувати наступні додатки?"</string>
     <string name="export_options_title">"Опції експорту"</string>
@@ -213,7 +213,7 @@
     <string name="sort_files">"Сортувати файли"</string>
     <string name="sort_time">"Від старих до нових"</string>
     <string name="x509_certificate_invalid">"Обраний X509Certificate неправильний!"</string>
-    <string name="x509_certificate_requirement_message">"Щоб підписати APK-файли власним ключем, AEE також потребує X509Certificate, експортований з відповідного приватного ключа pk8. Будь ласка, зверніться до сторінки документації за додатковою інформацією."</string>
+    <string name="x509_certificate_requirement_message">"Щоб підписати APK-файли власним ключем, ApS також потребує X509Certificate, експортований з відповідного приватного ключа pk8. Будь ласка, зверніться до сторінки документації за додатковою інформацією."</string>
     <string name="res_add_new">"Додати нове значення"</string>
     <string name="res_choose_new">"Виберіть нове значення \"%s\""</string>
     <string name="xml_editor_res_title">"Змінити ресурс:"</string>

@@ -4,10 +4,10 @@
     <string name="all">All</string>
     <string name="android_version">Android %s</string>
     <string name="apk_corrupted">APK file(s) is corrupted. Aborting…</string>
-    <string name="apk_installer">AEE APK Installer</string>
+    <string name="apk_installer">ApS APK Installer</string>
     <string name="apks">APK\'s</string>
     <string name="apply">Apply</string>
-    <string name="app_name_short" translatable="false">AEE</string>
+    <string name="app_name_short" translatable="false">ApS</string>
     <string name="apps">Apps</string>
     <string name="apps_exported">Exported APK\'s</string>
     <string name="apps_installed">Installed Apps</string>
@@ -22,10 +22,10 @@
     <string name="certificate">Certificate</string>
     <string name="choose_new">Choose New</string>
     <string name="clear_cache">Clear Cache</string>
-    <string name="clear_cache_summary">Delete internal settings of AEE</string>
+    <string name="clear_cache_summary">Delete internal settings of ApS</string>
     <string name="clearing_cache_message">Clearing Cache…</string>
     <string name="copying">Copying \'%s\'…</string>
-    <string name="copyright_text" translatable="false">2021–2026, APK Explorer &amp; Editor</string>
+    <string name="copyright_text" translatable="false">2021–2026, ApexStudio</string>
     <string name="decompiling">Decompiling \'%s\'…</string>
     <string name="delete">Delete</string>
     <string name="delete_all">Delete All</string>
@@ -36,9 +36,9 @@
     <string name="deleting">Deleting \'%s\'…</string>
     <string name="details">Details</string>
     <string name="documentation">Documentation</string>
-    <string name="documentation_summary">Check out AEE documentation</string>
+    <string name="documentation_summary">Check out ApS documentation</string>
     <string name="donations">Donations</string>
-    <string name="donations_summary">Support the development of AEE</string>
+    <string name="donations_summary">Support the development of ApS</string>
     <string name="discard">Discard</string>
     <string name="discard_message">Discard the changes made on this file?</string>
     <string name="export">Export</string>
@@ -73,11 +73,11 @@
     <string name="install_resign">Re-sign &amp; Install</string>
     <string name="install_storage">Install from Storage</string>
     <string name="installer_action">On Installing APK\'s</string>
-    <string name="installer_message">AEE Split APK installer will handle normal APK\'s, split APK\'s as well as \'xapk\', \'apks\' and \'apkm\' App bundles. In order to initialize an installation, simply select the installation file(s) from the next screen and follow onscreen instructions.</string>
+    <string name="installer_message">ApS Split APK installer will handle normal APK\'s, split APK\'s as well as \'xapk\', \'apks\' and \'apkm\' App bundles. In order to initialize an installation, simply select the installation file(s) from the next screen and follow onscreen instructions.</string>
     <string name="installation_cancel_message">Are you sure to cancel the installation?</string>
     <string name="installing">Installing %s…</string>
     <string name="invite_friends">Invite Friends</string>
-    <string name="invite_friends_Summary">Invite your friends to try AEE</string>
+    <string name="invite_friends_Summary">Invite your friends to try ApS</string>
     <string name="keypair_mismatch_message">Mismatching keypair!</string>
     <string name="keystore_alias_hint">Choose an Alias</string>
     <string name="keystore_alias_password_hint">Input Alias Password</string>
@@ -112,7 +112,7 @@
     <string name="preparing_bundle">Preparing app bundle for sharing…</string>
     <string name="preparing_bundle_install">Preparing \'%s\' for installation…</string>
     <string name="preparing_source">Preparing source for APK building…</string>
-    <string name="press_back">Press Back Button Again to close APK Explorer</string>
+    <string name="press_back">Press Back Button Again to close ApexStudio</string>
     <string name="privacy_policy">Privacy Policy</string>
     <string name="privacy_policy_summary">Read Privacy Policy</string>
     <string name="private_key">Private Key</string>
@@ -130,8 +130,8 @@
     <string name="quick_edits_toast_success">Modified APK file is generated.\n\nPath: \'%s\'</string>
     <string name="quick_edits_version_code">Version code</string>
     <string name="quick_edits_version_name">Version name</string>
-    <string name="rate_us">Rate AEE</string>
-    <string name="rate_us_Summary">Rate or/and Review AEE in Google Play</string>
+    <string name="rate_us">Rate ApS</string>
+    <string name="rate_us_Summary">Rate or/and Review ApS in Google Play</string>
     <string name="replace">Replace</string>
     <string name="replace_file_question">Replace %s with selected file?</string>
     <string name="replace_question">Replace %s with</string>
@@ -169,7 +169,7 @@
     <string name="sign_apk_custom">Custom Key</string>
     <string name="sign_apk_default">Default Key</string>
     <string name="sign_apk_with">Sign APK\'s with</string>
-    <string name="signature_warning">It is important to uninstall the old version (if exist) of the app before installing an AEE signed APK/App bundle to avoid installation failure due to signature mismatch.</string>
+    <string name="signature_warning">It is important to uninstall the old version (if exist) of the app before installing an ApS signed APK/App bundle to avoid installation failure due to signature mismatch.</string>
     <string name="signing">Signing \'%s\'…</string>
     <string name="signing_custom">Configure custom Key</string>
     <string name="signing_default">Sign with default Key</string>
@@ -188,25 +188,25 @@
     <string name="sort_size">Small to Big</string>
     <string name="sort_time">Old to New</string>
     <string name="source_code">Source Code</string>
-    <string name="source_code_summary">Checkout the source code of AEE</string>
-    <string name="split_apk_installer">AEE Split APK Installer</string>
+    <string name="source_code_summary">Checkout the source code of ApS</string>
+    <string name="split_apk_installer">ApS Split APK Installer</string>
     <string name="start">Start</string>
     <string name="success">Success</string>
     <string name="support_group">Support Group</string>
-    <string name="support_group_summary">Join AEE support group</string>
+    <string name="support_group_summary">Join ApS support group</string>
     <string name="system">System</string>
-    <string name="text_editor">AEE Text Editor</string>
+    <string name="text_editor">ApS Text Editor</string>
     <string name="transfer_exported_apk">Transferring previously Exported APK\'s to new path…</string>
-    <string name="unknown_file_message">AEE doesn\’t recognize \’%s\’. You can export the file to open it in another app, or try viewing it as plain text.</string>
+    <string name="unknown_file_message">ApS doesn\’t recognize \’%s\’. You can export the file to open it in another app, or try viewing it as plain text.</string>
     <string name="unsupported_file">Unsupported file</string>
-    <string name="unsupported_file_arsc">You\'re selected \'resources.arsc\', which is unfortunately impossible for AEE to read.\n\nWhat is resources.arsc?\nresources.arsc is a binary resource file containing the configuration-specific values of an application, such as integers, booleans and strings, as well as references to more complex resources, like UI layouts.\n\nHow to read resources.arsc?\nTools such as Apktool or Android Asset Packaging Tool (AAPT) shall be used to print out the contents of resources.arsc into human-readable format.</string>
-    <string name="unsupported_file_dex">You\'re selected a \'DEX\' (.dex) file, which is unfortunately impossible for AEE to read.\n\nWhat is a DEX file?\nA Dex file has code that is ultimately executed by the Android Runtime. Every APK\'s should have a \'classes.dex\' file, which references any classes or methods used within an app. Essentially, any Activity, Object, or Fragment used within the code base will be transformed into bytes within a Dex file that can be run as an Android app.\n\nHow to read a DEX file?\nA DEX file shall be converted to \'jar\' format and later into \'Java\' file using tools such as \'dex2jar\' and \'JD-GUI\'.</string>
+    <string name="unsupported_file_arsc">You\'re selected \'resources.arsc\', which is unfortunately impossible for ApS to read.\n\nWhat is resources.arsc?\nresources.arsc is a binary resource file containing the configuration-specific values of an application, such as integers, booleans and strings, as well as references to more complex resources, like UI layouts.\n\nHow to read resources.arsc?\nTools such as Apktool or Android Asset Packaging Tool (AAPT) shall be used to print out the contents of resources.arsc into human-readable format.</string>
+    <string name="unsupported_file_dex">You\'re selected a \'DEX\' (.dex) file, which is unfortunately impossible for ApS to read.\n\nWhat is a DEX file?\nA Dex file has code that is ultimately executed by the Android Runtime. Every APK\'s should have a \'classes.dex\' file, which references any classes or methods used within an app. Essentially, any Activity, Object, or Fragment used within the code base will be transformed into bytes within a Dex file that can be run as an Android app.\n\nHow to read a DEX file?\nA DEX file shall be converted to \'jar\' format and later into \'Java\' file using tools such as \'dex2jar\' and \'JD-GUI\'.</string>
     <string name="update">Update</string>
     <string name="user">User</string>
     <string name="user_interface">User Interface</string>
     <string name="wrong_extension">Please select a file with %s extension.</string>
     <string name="x509_certificate_invalid">Selected X509Certificate is invalid!</string>
-    <string name="x509_certificate_requirement_message">In order to sign APK\'s with a custom key, AEE also requires the X509Certificate exported from the same pk8 private key. Please refer the Documentation page for more info.</string>
+    <string name="x509_certificate_requirement_message">In order to sign APK\'s with a custom key, ApS also requires the X509Certificate exported from the same pk8 private key. Please refer the Documentation page for more info.</string>
     <string name="xml_corrupted">XML string is corrupted. Aborting…</string>
     <string name="xml_decode_failed">Failed to decode %s</string>
     <string name="xml_editor_res_title">Modify this resource:</string>

@@ -1,11 +1,11 @@
-package com.apk.editor.utils.menu;
+package com.shaheer.apexstudio.utils.menu;
 
 import android.app.Activity;
 import android.content.Context;
 import android.net.Uri;
 
-import com.apk.editor.R;
-import com.apk.editor.utils.tasks.ExploreAPK;
+import com.shaheer.apexstudio.R;
+import com.shaheer.apexstudio.utils.tasks.ExploreAPK;
 
 import java.io.File;
 import java.util.Objects;
@@ -15,7 +15,7 @@ import in.sunilpaulmathew.sCommon.Dialog.sSingleItemDialog;
 import in.sunilpaulmathew.sCommon.FileUtils.sFileUtils;
 
 /*
- * Created by APK Explorer & Editor <apkeditor@protonmail.com> on March 16, 2025
+ * Created by ApexStudio <apexstudio@sanaullahshaheer.dpdns.org> on March 16, 2025
  */
 public class ExploreOptionsMenu {
 

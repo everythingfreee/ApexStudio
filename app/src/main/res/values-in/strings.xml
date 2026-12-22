@@ -10,9 +10,9 @@
     <string name="delete">"Menghapus"</string>
     <string name="delete_question">"Hapus %s?"</string>
     <string name="documentation">"Dokumentasi"</string>
-    <string name="documentation_summary">"Periksa dokumen AEE"</string>
+    <string name="documentation_summary">"Periksa dokumen ApS"</string>
     <string name="donations">"Donasi"</string>
-    <string name="donations_summary">"Bantu mengembangkan AEE"</string>
+    <string name="donations_summary">"Bantu mengembangkan ApS"</string>
     <string name="export">"Ekspor"</string>
     <string name="export_question">"Ekspor ke penyimpanan perangkat?"</string>
     <string name="export_complete_message">"Sumber daya yang dipilih berhasil diekspor ke '%s'!"</string>
@@ -22,15 +22,15 @@
     <string name="install_question">"Pasang %s?"</string>
     <string name="installing">"Memasang %s…"</string>
     <string name="invite_friends">"Undang Teman"</string>
-    <string name="invite_friends_Summary">"Undang teman untuk menggunakan AEE"</string>
+    <string name="invite_friends_Summary">"Undang teman untuk menggunakan ApS"</string>
     <string name="last_modified">"Terakhir dimodifikasi: %s"</string>
     <string name="open_as_text">"Buka sebagai text"</string>
     <string name="permission_denied_message">"Izin ditolak untuk mengakses penyimpanan perangkat!"</string>
     <string name="preparing_apk">"Menyiapkan APK %s…"</string>
     <string name="press_back">"Klik sekali lagi untuk keluar APK Exporer!"</string>
     <string name="projects">"Projek"</string>
-    <string name="rate_us">"Nilai AEE"</string>
-    <string name="rate_us_Summary">"Nilai atau/dan lihat AEE di Google Play"</string>
+    <string name="rate_us">"Nilai ApS"</string>
+    <string name="rate_us_Summary">"Nilai atau/dan lihat ApS di Google Play"</string>
     <string name="replace">"Ganti"</string>
     <string name="replace_question">"Ganti dengan %s"</string>
     <string name="report_issue">"Lapor isu"</string>
@@ -46,21 +46,21 @@
     <string name="signing">"Menandatangani '%s'…"</string>
     <string name="size">"Ukuran: %s"</string>
     <string name="source_code">"Sumber Code"</string>
-    <string name="source_code_summary">"Lihat kode sumber AEE"</string>
-    <string name="split_apk_installer">"Pemasang APK AEE Split"</string>
+    <string name="source_code_summary">"Lihat kode sumber ApS"</string>
+    <string name="split_apk_installer">"Pemasang APK ApS Split"</string>
     <string name="support_group">"Dukung Grup"</string>
-    <string name="support_group_summary">"Gabung grup AEE"</string>
+    <string name="support_group_summary">"Gabung grup ApS"</string>
     <string name="system">"Sistem"</string>
-    <string name="unknown_file_message">"AEE tidak menangani '%s' saat ini.  Jika Anda mengetahui format file ini, Anda dapat mengekspor file ini ke penyimpanan perangkat dan mencoba mengedit menggunakan aplikasi pihak ketiga yang didukung.  Sebagai alternatif, Anda dapat mencoba membukanya sebagai file teks?"</string>
+    <string name="unknown_file_message">"ApS tidak menangani '%s' saat ini.  Jika Anda mengetahui format file ini, Anda dapat mengekspor file ini ke penyimpanan perangkat dan mencoba mengedit menggunakan aplikasi pihak ketiga yang didukung.  Sebagai alternatif, Anda dapat mencoba membukanya sebagai file teks?"</string>
     <string name="unsupported_file">"File tidak didukung"</string>
-    <string name="unsupported_file_arsc">"Anda memilih 'resources.arsc', yang sayangnya tidak mungkin dibaca oleh AEE.
+    <string name="unsupported_file_arsc">"Anda memilih 'resources.arsc', yang sayangnya tidak mungkin dibaca oleh ApS.
 
         Apa itu resources.arsc?
         resources.arsc adalah file sumber daya biner yang berisi nilai spesifik konfigurasi aplikasi, seperti bilangan bulat, boolean, dan string, serta referensi ke sumber daya yang lebih kompleks, seperti tata letak UI.
 
         Bagaimana cara membaca resources.arsc?
         Alat seperti Apktool atau Android Asset Packaging Tool (AAPT) akan digunakan untuk mencetak konten resources.arsc ke dalam format yang dapat dibaca manusia."</string>
-    <string name="unsupported_file_dex">"Anda memilih file 'DEX' (.dex), yang sayangnya tidak mungkin dibaca oleh AEE.
+    <string name="unsupported_file_dex">"Anda memilih file 'DEX' (.dex), yang sayangnya tidak mungkin dibaca oleh ApS.
 
         Apa itu file DEX?
         File Dex memiliki kode yang akhirnya dieksekusi oleh Android Runtime.  Setiap APK harus memiliki file 'classes.dex', yang mereferensikan semua kelas atau metode yang digunakan dalam aplikasi.  Pada dasarnya, Aktivitas, Objek, atau Fragmen apa pun yang digunakan dalam basis kode akan diubah menjadi byte dalam file Dex yang dapat dijalankan sebagai aplikasi Android.
@@ -79,7 +79,7 @@
     <string name="signing_default">"Sign dengan kunci default"</string>
     <string name="signing_question">"Gunakan '%s' sebagai yang baru"</string>
     <string name="signing_title">"Signing APK"</string>
-    <string name="apk_installer">"AEE Pemasang APK"</string>
+    <string name="apk_installer">"ApS Pemasang APK"</string>
     <string name="bundle_install_question">"Apakah Anda yakin memasang berkas app '%s'?"</string>
     <string name="export_project_question">"Buat salinan folder proyek ini ke penyimpanan perangkat?"</string>
     <string name="export_project_replace">"'%s' sudah ada!  Apakah Anda ingin menggantinya?"</string>
@@ -88,13 +88,13 @@
     <string name="exporting">"Mengekspor %s…"</string>
     <string name="got_it">"Mengerti"</string>
     <string name="install_storage">"Pasang dari Penyimpanan"</string>
-    <string name="installer_message">"Pemasang AEE Split APK akan menangani APK normal, APK split serta 'xapk', 'apks' dan 'apkm' App bundles.  Untuk menginisialisasi instalasi, cukup pilih file instalasi dari layar berikutnya dan ikuti petunjuk di layar."</string>
+    <string name="installer_message">"Pemasang ApS Split APK akan menangani APK normal, APK split serta 'xapk', 'apks' dan 'apkm' App bundles.  Untuk menginisialisasi instalasi, cukup pilih file instalasi dari layar berikutnya dan ikuti petunjuk di layar."</string>
     <string name="installation_cancel_message">"Apakah Anda yakin akan membatalkan penginstalan?"</string>
     <string name="name_empty">"Nama wajib diisi!  Aborsi."</string>
     <string name="ok">"OK"</string>
     <string name="preparing_bundle_install">"Mempersiapkan '%s' untuk penginstalan…"</string>
     <string name="select_apk">"Pilih APK Terpisah"</string>
-    <string name="signature_warning">"Penting untuk mencopot pemasangan versi lama (jika ada) aplikasi sebelum memasang bundel APK/Aplikasi bertanda tangan AEE untuk menghindari kegagalan penginstalan karena ketidakcocokan tanda tangan!"</string>
+    <string name="signature_warning">"Penting untuk mencopot pemasangan versi lama (jika ada) aplikasi sebelum memasang bundel APK/Aplikasi bertanda tangan ApS untuk menghindari kegagalan penginstalan karena ketidakcocokan tanda tangan!"</string>
     <string name="wrong_extension">"Silakan pilih file dengan ekstensi %s."</string>
     <string name="yes">"Iya"</string>
     <string name="apk_corrupted">"File APK rusak!  Aborsi."</string>
@@ -108,7 +108,7 @@
     <string name="sort_by_id">"ID Paket"</string>
     <string name="sort_order">"A-Z"</string>
     <string name="clear_cache">"Bersihkan Sampah"</string>
-    <string name="clear_cache_summary">"Hapus pengaturan internal AEE"</string>
+    <string name="clear_cache_summary">"Hapus pengaturan internal ApS"</string>
     <string name="export_options">"Saat Mengekspor (APK)"</string>
     <string name="installer_action">"Saat Menginstal APK"</string>
     <string name="project_exist_action">"Saat Keluar dari Proyek"</string>
@@ -120,7 +120,7 @@
     <string name="sign_apk_default">"Kunci Default"</string>
     <string name="sign_apk_with">"Sign APK dengan"</string>
     <string name="file_path_error">"Gagal mendapatkan jalur file dari Manajer File eksternal!"</string>
-    <string name="text_editor">"Editor Teks AEE"</string>
+    <string name="text_editor">"Editor Teks ApS"</string>
     <string name="discard">"Membuang"</string>
     <string name="discard_message">"Buang perubahan yang dibuat pada file ini?"</string>
     <string name="language">"Bahasa"</string>

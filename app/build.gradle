@@ -22,7 +22,7 @@ android {
     }
 
     compileSdkVersion 37
-    namespace 'com.apk.editor'
+    namespace 'com.shaheer.apexstudio'
 
     defaultConfig {
         minSdkVersion 23
@@ -58,11 +58,11 @@ android {
     flavorDimensions.add("release")
     productFlavors {
         play {
-            applicationId "com.apk.explorer"
+            applicationId "com.shaheer.apexstudio"
             dimension "release"
         }
         full {
-            applicationId "com.apk.editor"
+            applicationId "com.shaheer.apexstudio"
             dimension "release"
         }
     }

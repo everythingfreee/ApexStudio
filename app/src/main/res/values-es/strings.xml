@@ -10,9 +10,9 @@
     <string name="delete">"Borrar"</string>
     <string name="delete_question">"¿Deseas borrar %s?"</string>
     <string name="documentation">"Documentación"</string>
-    <string name="documentation_summary">"Consultar documentación de AEE"</string>
+    <string name="documentation_summary">"Consultar documentación de ApS"</string>
     <string name="donations">"Donaciones"</string>
-    <string name="donations_summary">"Apoya el desarrollo de AEE"</string>
+    <string name="donations_summary">"Apoya el desarrollo de ApS"</string>
     <string name="export">"Exportar"</string>
     <string name="export_question">"¿Exportar a un dispositivo de almacenamiento?"</string>
     <string name="export_complete_message">"El recurso seleccionado se exporta con éxito a '%s'"</string>
@@ -22,15 +22,15 @@
     <string name="install_question">"¿Instalar %s?"</string>
     <string name="installing">"Instalando %s…"</string>
     <string name="invite_friends">"Invitar amigos"</string>
-    <string name="invite_friends_Summary">"Invita a tus amistades a probar AEE"</string>
+    <string name="invite_friends_Summary">"Invita a tus amistades a probar ApS"</string>
     <string name="last_modified">"Última modificación: %s"</string>
     <string name="open_as_text">"Abrir como texto"</string>
     <string name="permission_denied_message">"Permiso denegado para escribir en el almacén."</string>
     <string name="preparing_apk">"Preparando APK de %s…"</string>
-    <string name="press_back">"¡Presione otra vez el botón atrás para salir de APK Explorer!"</string>
+    <string name="press_back">"¡Presione otra vez el botón atrás para salir de ApexStudio!"</string>
     <string name="projects">"Proyectos"</string>
-    <string name="rate_us">"Calificar AEE"</string>
-    <string name="rate_us_Summary">"Califica y/o reseña AEE en Google Play"</string>
+    <string name="rate_us">"Calificar ApS"</string>
+    <string name="rate_us_Summary">"Califica y/o reseña ApS en Google Play"</string>
     <string name="replace">"Reemplazar"</string>
     <string name="replace_question">"Reemplazar %s por"</string>
     <string name="report_issue">"Reportar error"</string>
@@ -46,21 +46,21 @@
     <string name="signing">"Firmando %s…"</string>
     <string name="size">"Tamaño: %s"</string>
     <string name="source_code">"Código fuente"</string>
-    <string name="source_code_summary">"Consulta el código fuente de AEE"</string>
-    <string name="split_apk_installer">"Instalador APK modular de AEE"</string>
+    <string name="source_code_summary">"Consulta el código fuente de ApS"</string>
+    <string name="split_apk_installer">"Instalador APK modular de ApS"</string>
     <string name="support_group">"Grupo de apoyo"</string>
-    <string name="support_group_summary">"Únete al grupo de apoyo de la AEE"</string>
+    <string name="support_group_summary">"Únete al grupo de apoyo de la ApS"</string>
     <string name="system">"Sistema"</string>
-    <string name="unknown_file_message">"AEE no admite %s por el momento. Si conoces este formato de archivo, deberías exportar este archivo al almacenamiento del dispositivo e intentar editarlo con otra aplicación. De lo contrario, ¿deseas abrir de todos modos?"</string>
+    <string name="unknown_file_message">"ApS no admite %s por el momento. Si conoces este formato de archivo, deberías exportar este archivo al almacenamiento del dispositivo e intentar editarlo con otra aplicación. De lo contrario, ¿deseas abrir de todos modos?"</string>
     <string name="unsupported_file">"Archivo no soportado"</string>
-    <string name="unsupported_file_arsc">"Has seleccionado resources.arsc, que desafortunadamente AEE no puede leer.
+    <string name="unsupported_file_arsc">"Has seleccionado resources.arsc, que desafortunadamente ApS no puede leer.
 
         ¿Qué es resources.arsc?
         resources.arsc es un archivo de recursos binarios que contiene valores de configuración específicos para una aplicación, como enteros, booleanos, pero también referencias a recursos más complejos, como el diseño de la interfaz de usuario.
 
         ¿Cómo leer resources.arsc?
         Herramientas como Apktool o Android Asset Packaging Tool (AAPT) pueden utilizarse para mostrar el contenido de resources.arsc en un formato comprensible para el ser humano."</string>
-    <string name="unsupported_file_dex">"Has seleccionado un archivo DEX (.dex) que desafortunadamente no puede ser leído por AEE.
+    <string name="unsupported_file_dex">"Has seleccionado un archivo DEX (.dex) que desafortunadamente no puede ser leído por ApS.
 
         ¿Qué es un archivo DEX?
         Un archivo DEX tiene código que es ejecutado al final por el Android Runtime. Cada APK debe tener un archivo 'classes.dex' que hace referencia a todas las clases y métodos utilizados en la aplicación. Esencialmente, cualquier Actividad, Objeto o Fragmento utilizado en el código será transformado en bytes en el archivo DEX para ser ejecutado como una aplicación Android.
@@ -79,7 +79,7 @@
     <string name="signing_default">"Firmar con la clave predeterminada"</string>
     <string name="signing_question">"Usar '%s' como nueva clave"</string>
     <string name="signing_title">"Firma de APK"</string>
-    <string name="apk_installer">"Instalador AEE de APK"</string>
+    <string name="apk_installer">"Instalador ApS de APK"</string>
     <string name="bundle_install_question">"¿Está seguro de instalar el paquete de aplicaciones '%s'?"</string>
     <string name="export_project_question">"¿Deseas duplicar el proyecto en el almacenamiento del dispositivo?"</string>
     <string name="export_project_replace">"¡%s ya existe! ¿Deseas reemplazar?"</string>
@@ -88,13 +88,13 @@
     <string name="exporting">"Exportando %s…"</string>
     <string name="got_it">"Entendido"</string>
     <string name="install_storage">"Instalar desde almacenamiento"</string>
-    <string name="installer_message">"El instalador modular AEE de APK soporta APKs normales, APKs modulares, así como paquetes de aplicaciones xapk, apks y apkm. Para iniciar una instalación, sólo tienes que seleccionar el/los archivo(s) de instalación en la siguiente pantalla y seguir las instrucciones que aparecen en ella."</string>
+    <string name="installer_message">"El instalador modular ApS de APK soporta APKs normales, APKs modulares, así como paquetes de aplicaciones xapk, apks y apkm. Para iniciar una instalación, sólo tienes que seleccionar el/los archivo(s) de instalación en la siguiente pantalla y seguir las instrucciones que aparecen en ella."</string>
     <string name="installation_cancel_message">"¿Está seguro de cancelar la instalación?"</string>
     <string name="name_empty">"¡El nombre no puede estar vacío! Abortando."</string>
     <string name="ok">"Aceptar"</string>
     <string name="preparing_bundle_install">"Preparando '%s' para la instalación"</string>
     <string name="select_apk">"Seleccione el APK modulado"</string>
-    <string name="signature_warning">"Es importante desinstalar la versión antigua (si existe) de la aplicación antes de instalar un APK/paquete de aplicaciones firmado por AEE para evitar que la instalación falle debido a la incompatibilidad de la firma."</string>
+    <string name="signature_warning">"Es importante desinstalar la versión antigua (si existe) de la aplicación antes de instalar un APK/paquete de aplicaciones firmado por ApS para evitar que la instalación falle debido a la incompatibilidad de la firma."</string>
     <string name="wrong_extension">"Por favor, selecciona un archivo con la extensión %s."</string>
     <string name="yes">"Sí"</string>
     <string name="apk_corrupted">"¡Corrupción entre archivo(s) APK! Abortando."</string>
@@ -108,7 +108,7 @@
     <string name="sort_by_id">"ID de paquete"</string>
     <string name="sort_order">"A-Z"</string>
     <string name="clear_cache">"Limpiar caché"</string>
-    <string name="clear_cache_summary">"Borra ajustes internos de AEE"</string>
+    <string name="clear_cache_summary">"Borra ajustes internos de ApS"</string>
     <string name="export_options">"De exportación (APK)"</string>
     <string name="installer_action">"Al instalar un APK"</string>
     <string name="project_exist_action">"Cuando se cierra un proyecto"</string>
@@ -120,7 +120,7 @@
     <string name="sign_apk_default">"Clave predeterminada"</string>
     <string name="sign_apk_with">"Firmar APKs con"</string>
     <string name="file_path_error">"No se ha podido recuperar la ruta del archivo desde el gestor de archivos externo."</string>
-    <string name="text_editor">"Editor de texto AEE"</string>
+    <string name="text_editor">"Editor de texto ApS"</string>
     <string name="discard">"Descartar"</string>
     <string name="discard_message">"¿Deshacer los cambios realizados en este archivo?"</string>
     <string name="language">"Idioma"</string>

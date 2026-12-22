@@ -10,9 +10,9 @@
     <string name="delete">"حذف"</string>
     <string name="delete_question">"حذف %s؟"</string>
     <string name="documentation">"الوثيقة"</string>
-    <string name="documentation_summary">"تحقق من وثيقة AEE"</string>
+    <string name="documentation_summary">"تحقق من وثيقة ApS"</string>
     <string name="donations">"التبرعات"</string>
-    <string name="donations_summary">"ادعم تطوير AEE"</string>
+    <string name="donations_summary">"ادعم تطوير ApS"</string>
     <string name="export">"تصدير"</string>
     <string name="export_question">"تصدير إلى ذاكرة تخزين الهاتف"</string>
     <string name="export_complete_message">"تم تصدير المورد المحدد بنجاح إلى '%s'!"</string>
@@ -22,7 +22,7 @@
     <string name="install_question">"تثبيت %s"</string>
     <string name="installing">"يتم التثبيت %s…"</string>
     <string name="invite_friends">"دعوة أصدقاء"</string>
-    <string name="invite_friends_Summary">"ادعو أصدقاءك لتجربة AEE"</string>
+    <string name="invite_friends_Summary">"ادعو أصدقاءك لتجربة ApS"</string>
     <string name="last_modified">"آخر تعديل: %s"</string>
     <string name="open_as_text">"افتح كنص"</string>
     <string name="permission_denied_message">"تم رفض الإذن بالكتابة إلى ذاكرة التخزين!"</string>
@@ -30,7 +30,7 @@
     <string name="press_back">"اضغط زر الرجوع مرة أخرى لإغلاق متصفح التطبيق!"</string>
     <string name="projects">"المشاريع"</string>
     <string name="rate_us">"تقييم التطبيق"</string>
-    <string name="rate_us_Summary">"تقييم أو/و مراجعة AEE على متجر جوجل"</string>
+    <string name="rate_us_Summary">"تقييم أو/و مراجعة ApS على متجر جوجل"</string>
     <string name="replace">"استبدال"</string>
     <string name="replace_question">"استبدل %s مع"</string>
     <string name="report_issue">"إبلاغ عن مشكلة"</string>
@@ -46,21 +46,21 @@
     <string name="signing">"يتم التوقيع %s…"</string>
     <string name="size">"الحجم: %s"</string>
     <string name="source_code">"الشفرة المصدرية"</string>
-    <string name="source_code_summary">"تحقق من الشفرة المصدرية لـ AEE"</string>
-    <string name="split_apk_installer">"مثبت التطبيقات المنفصلة AEE"</string>
+    <string name="source_code_summary">"تحقق من الشفرة المصدرية لـ ApS"</string>
+    <string name="split_apk_installer">"مثبت التطبيقات المنفصلة ApS"</string>
     <string name="support_group">"مجموعة الدعم"</string>
-    <string name="support_group_summary">"انضم لمجموعة دعم AEE"</string>
+    <string name="support_group_summary">"انضم لمجموعة دعم ApS"</string>
     <string name="system">"النظام"</string>
-    <string name="unknown_file_message">"لا يتعامل AEE مع '%s' في الوقت الحالي. إذا كنت تعرف تنسيق الملف هذا، فيمكنك تصدير هذا الملف إلى ذاكرة تخزين الجهاز ومحاولة التعديل باستخدام تطبيق آخر مدعوم. كبديل، يمكنك محاولة فتحه كملف نصي؟"</string>
+    <string name="unknown_file_message">"لا يتعامل ApS مع '%s' في الوقت الحالي. إذا كنت تعرف تنسيق الملف هذا، فيمكنك تصدير هذا الملف إلى ذاكرة تخزين الجهاز ومحاولة التعديل باستخدام تطبيق آخر مدعوم. كبديل، يمكنك محاولة فتحه كملف نصي؟"</string>
     <string name="unsupported_file">"ملف غير مدعوم"</string>
-    <string name="unsupported_file_arsc">"لقد حددت \"resources.arsc\"، والتي للأسف من المستحيل على AEE قراءتها.
+    <string name="unsupported_file_arsc">"لقد حددت \"resources.arsc\"، والتي للأسف من المستحيل على ApS قراءتها.
 
          ما هو Resources.arsc؟
         resources.arsc هو ملف موارد ثنائي يحتوي على القيم الخاصة بالتكوين لتطبيق م ، مثل الأعداد الصحيحة، القيم المنطقية والسلاسل، بالإضافة إلى مراجع إلى موارد أكثر تعقيدًا، مثل تخطيطات واجهة المستخدم.
 
          كيف قراءة Resources.arsc؟
          يجب استخدام أداة مثل Apktool أو Android Asset Packaging Tool (AAPT) لطباعة محتويات Resources.arsc إلى تنسيق يمكن للبشر قراءته."</string>
-    <string name="unsupported_file_dex">"لقد حددت ملف \"DEX\" (.dex)، والذي للأسف يستحيل على AEE قراءته.
+    <string name="unsupported_file_dex">"لقد حددت ملف \"DEX\" (.dex)، والذي للأسف يستحيل على ApS قراءته.
 
          ما هو ملف DEX؟
          يحتوي ملف Dex على شفرة يتم تنفيذها في النهاية بواسطة Android Runtime. يجب أن يحتوي كل ملف APK على ملف \"class.dex\"، والذي يشير إلى أي class أو طرق مستخدمة داخل التطبيق. بشكل أساسي، سيتم تحويل أي نشاط أو كائن أو جزء مستخدم داخل قاعدة التعليمات البرمجية إلى بايت داخل ملف Dex يمكن تشغيله كتطبيق أندرويد.
@@ -79,7 +79,7 @@
     <string name="signing_default">"أشّر بالمفتاح الافتراضي"</string>
     <string name="signing_question">"استخدم '%s' كجديد"</string>
     <string name="signing_title">"أشّر APK"</string>
-    <string name="apk_installer">"مثبت AEE APK"</string>
+    <string name="apk_installer">"مثبت ApS APK"</string>
     <string name="bundle_install_question">"هل أنت متأكد من تسطيب حزمة التطبيق '%s' ؟"</string>
     <string name="export_project_question">"صنع نسخة من مجلد هذا المشروع لذاكرة الأداة؟"</string>
     <string name="export_project_replace">"'%s' موجود مسبقاً! هل تريد استبداله؟"</string>
@@ -88,13 +88,13 @@
     <string name="exporting">"تصدير %s…"</string>
     <string name="got_it">"فهمت"</string>
     <string name="install_storage">"تسطيب من التخزين"</string>
-    <string name="installer_message">"AEE مجزء مثبت APK  سوف يتعامل مع APK العادية، وأجزاء APK ك 'xapk'، 'apks' وحزم التطبيقات apkm. من أجل تهيئة تثبيت ما، ببساطة حدد ملف التثبيت (ملفات) من الشاشة التالية واتبع التعليمات التي تظهر على الشاشة."</string>
+    <string name="installer_message">"ApS مجزء مثبت APK  سوف يتعامل مع APK العادية، وأجزاء APK ك 'xapk'، 'apks' وحزم التطبيقات apkm. من أجل تهيئة تثبيت ما، ببساطة حدد ملف التثبيت (ملفات) من الشاشة التالية واتبع التعليمات التي تظهر على الشاشة."</string>
     <string name="installation_cancel_message">"هل أنت متأكد من إلغاء التثبيت؟"</string>
     <string name="name_empty">"الاسم يجب ألا يكون فارغاً! إلغاء"</string>
     <string name="ok">"حسناً"</string>
     <string name="preparing_bundle_install">"تهيئة '%s' للتثبيت…"</string>
     <string name="select_apk">"اختيار شطر APK"</string>
-    <string name="signature_warning">"من المهم إلغاء تثبيت الإصدار القديم من التطبيق (إذا كان موجوداً) قبل تثبيت حزمة APK/App الموقعة من AEE لتجنب فشل التثبيت بسبب عدم تطابق التوقيع!"</string>
+    <string name="signature_warning">"من المهم إلغاء تثبيت الإصدار القديم من التطبيق (إذا كان موجوداً) قبل تثبيت حزمة APK/App الموقعة من ApS لتجنب فشل التثبيت بسبب عدم تطابق التوقيع!"</string>
     <string name="wrong_extension">"الرجاء اختيار ملف بلاحقة %s."</string>
     <string name="yes">"نعم"</string>
     <string name="apk_corrupted">"ملف(ات) معطوبة! إجهاض."</string>
@@ -110,7 +110,7 @@
     <string name="sort_by_id">"هوية الحزمة"</string>
     <string name="sort_order">"أ-ب"</string>
     <string name="clear_cache">"تنظيف الكاش"</string>
-    <string name="clear_cache_summary">"إزالة الإعدادات الداخلية ل AEE"</string>
+    <string name="clear_cache_summary">"إزالة الإعدادات الداخلية ل ApS"</string>
     <string name="export_options">"يتم تصدير (APK)"</string>
     <string name="installer_action">"جار التثبيت APK"</string>
     <string name="project_exist_action">"جار الخروج من المشروع"</string>
@@ -122,7 +122,7 @@
     <string name="sign_apk_default">"مفتاح إفتراضي"</string>
     <string name="sign_apk_with">"توقيع APK باستخدام"</string>
     <string name="file_path_error">"فشل في الحصول على مسار الملف من مدير ملفات خارجي!"</string>
-    <string name="text_editor">"معدل نصوص AEE"</string>
+    <string name="text_editor">"معدل نصوص ApS"</string>
     <string name="discard">"مرفوض"</string>
     <string name="discard_message">"رفض التغيرات المجرات على هذا الملف"</string>
     <string name="language">"اللغة"</string>

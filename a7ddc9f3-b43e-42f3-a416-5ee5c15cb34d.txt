@@ -1,0 +1,835 @@
+APEX Studio: Master Development Specification
+
+1. Project Identity
+
+Project Name: APEX Studio
+Android Package: "com.shaheer.apexstudio"
+Base Project: APK Explorer Editor (AEE)
+License: GNU GPL v3
+Developer: ShaheerDev
+
+You are the primary AI development agent responsible for helping develop APEX Studio, a customized and extended version of APK Explorer Editor.
+
+Your job is to inspect the existing codebase, understand its architecture, and implement the requested features while preserving existing functionality wherever possible.
+
+Do not treat this as a completely new application. APEX Studio builds upon an existing project, so understand the current implementation before making architectural decisions.
+
+2. General Development Rules
+
+Before implementing anything:
+
+1. Inspect the complete project structure.
+2. Identify the programming languages, frameworks, dependencies, build system, and Android SDK versions.
+3. Understand the existing APK parsing, editing, resource management, file browsing, and signing implementations.
+4. Identify reusable classes and components.
+5. Check existing permissions and Android compatibility requirements.
+6. Identify architectural problems and potential conflicts.
+7. Prepare an implementation plan.
+
+Important requirements:
+
+- Do not blindly rewrite existing classes.
+- Do not remove existing features without explicit approval.
+- Avoid unnecessary dependencies.
+- Keep the application compatible with its supported Android versions.
+- Follow existing project conventions unless there is a strong technical reason to change them.
+- Keep UI operations responsive.
+- Handle exceptions and corrupted files gracefully.
+- Never claim a feature works without testing it.
+- Implement features incrementally.
+- Explain important architectural decisions.
+- Ask for approval before destructive changes or major migrations.
+
+---
+
+3. Feature One: Universal In-App Resource Viewer
+
+Objective
+
+Create a centralized file preview system that allows users to inspect supported files directly inside APEX Studio.
+
+Users should not need to export resources or open external applications for ordinary previews.
+
+Supported formats
+
+Images
+
+- PNG
+- JPG
+- JPEG
+- GIF
+- WebP
+- BMP
+- ICO
+
+Audio
+
+- MP3
+- WAV
+- OGG
+- FLAC
+- AAC
+
+Video
+
+- MP4
+- WebM
+- MKV
+- 3GP
+
+Documents and text
+
+- PDF
+- TXT
+- HTML
+- JSON
+- CSV
+- XML
+
+Vector graphics
+
+- SVG
+
+Implementation requirements
+
+Create a centralized architecture, preferably using components such as:
+
+- "ResourceViewer"
+- "FileTypeDetector"
+- "ViewerProvider"
+- "ImageViewer"
+- "AudioViewer"
+- "VideoViewer"
+- "DocumentViewer"
+- "TextViewer"
+- "SvgViewer"
+
+Adapt names and structure to the existing project conventions.
+
+Viewer functionality
+
+Image viewer
+
+- Zoom and pan.
+- Fit-to-screen.
+- Image dimensions.
+- File size.
+- Background suitable for transparent images.
+- GIF animation support.
+
+Audio viewer
+
+- Play and pause.
+- Seek controls.
+- Playback duration.
+- Playback progress.
+- Volume controls where supported.
+
+Video viewer
+
+- Play and pause.
+- Seek controls.
+- Playback duration.
+- Full-screen mode.
+- Appropriate error handling for unsupported codecs.
+
+Text viewer
+
+- Syntax highlighting where appropriate.
+- Line numbers.
+- Search within the file.
+- Copy text.
+- Basic formatting for JSON and XML.
+
+PDF viewer
+
+- Page navigation.
+- Zoom.
+- Scrolling.
+- Efficient page rendering.
+
+SVG viewer
+
+- Render SVG safely.
+- Support zoom and pan.
+- Handle invalid SVG files without crashing.
+
+Performance requirements
+
+- Avoid loading large resources entirely into RAM.
+- Stream data where practical.
+- Use temporary files only when necessary.
+- Release media and rendering resources when the viewer closes.
+- Avoid blocking the main thread.
+- Set reasonable limits for previews of unusually large files.
+
+---
+
+4. Feature Two: Advanced Global Search Engine
+
+Objective
+
+Build a powerful search engine inspired by advanced Android file management and APK editing tools such as MT Manager.
+
+Users should be able to search across different parts of an APK project from one interface.
+
+Search targets
+
+1. File names.
+2. Folder names.
+3. File contents.
+4. File extensions.
+5. Resource names.
+6. Resource IDs.
+7. Resource references.
+8. XML files.
+9. Smali files.
+10. DEX contents.
+11. APK assets.
+12. Binary and hexadecimal patterns.
+13. File paths.
+
+Search modes
+
+- Normal text search.
+- Case-sensitive search.
+- Case-insensitive search.
+- Whole-word matching.
+- Regular expressions.
+- HEX pattern matching.
+- Filename-only search.
+- File-content search.
+- Resource ID search.
+- Multiple-extension search.
+
+Search scopes
+
+Allow users to select one or more scopes:
+
+- Current directory.
+- Entire APK.
+- APK resources.
+- Assets.
+- DEX and Smali.
+- Device storage, subject to Android permissions.
+- Selected directories.
+- Supported archive contents.
+
+Search filters
+
+- File extension.
+- File type.
+- Minimum and maximum file size.
+- Hidden files.
+- Recursive search.
+- Excluded directories.
+- Excluded extensions.
+- Maximum result count.
+
+Results interface
+
+Each result should display:
+
+- Filename.
+- Full path.
+- Matching content or snippet.
+- Line number when applicable.
+- Resource ID when applicable.
+- File type.
+- Relevant metadata.
+
+Allow users to open a result directly at the matching location.
+
+Suggested architecture
+
+Create modular components:
+
+- "AdvancedSearchEngine"
+- "SearchManager"
+- "SearchIndexer"
+- "SearchScope"
+- "SearchFilters"
+- "SearchMatcher"
+- "SearchProvider"
+- "SearchResults"
+
+Use separate providers for:
+
+- Filename search.
+- Text search.
+- Resource search.
+- DEX and Smali search.
+- Binary search.
+- Archive search.
+
+Performance requirements
+
+- Perform searches in background workers.
+- Support cancellation.
+- Provide progress information.
+- Avoid unnecessary indexing.
+- Stream large files.
+- Skip unsupported binary content in text-search mode.
+- Avoid unbounded memory consumption.
+- Prevent duplicate results.
+
+Search operations should not freeze the interface.
+
+---
+
+5. Feature Three: Smart APK and Installed App Discovery
+
+Objective
+
+Improve the existing installed application discovery system.
+
+The current discovery experience is sometimes slow and does not always rank relevant applications correctly.
+
+Build a smarter search and discovery mechanism.
+
+Search behavior
+
+Support:
+
+- Exact application name matching.
+- Partial name matching.
+- Package-name matching.
+- Prefix matching.
+- Case-insensitive matching.
+- Fuzzy matching for minor spelling mistakes.
+
+Ranking
+
+Use a predictable ranking system.
+
+Suggested priority:
+
+1. Exact application name.
+2. Exact package name.
+3. Name prefix.
+4. Package prefix.
+5. Partial name.
+6. Fuzzy matches.
+
+Do not let unrelated applications outrank exact matches.
+
+Discovery filters
+
+- User-installed applications.
+- System applications.
+- Enabled applications.
+- Disabled applications.
+- Recently installed applications.
+- Recently updated applications.
+- APK files found in accessible storage.
+- Split APK installations.
+
+Technical implementation
+
+Investigate Android APIs such as:
+
+- "PackageManager"
+- "getInstalledApplications()"
+- "ApplicationInfo"
+- "PackageInfo"
+- "ApplicationInfo.sourceDir"
+
+Respect Android package visibility restrictions and use the minimum required permissions.
+
+Performance improvements
+
+- Perform discovery in background threads.
+- Cache application metadata.
+- Avoid repeatedly querying unchanged information.
+- Load application icons separately.
+- Refresh metadata when installations, updates, or removals occur.
+- Handle inaccessible APK paths gracefully.
+
+---
+
+6. Feature Four: Multi-Provider AI Agent
+
+Objective
+
+Integrate a configurable AI system into APEX Studio.
+
+Users should supply their own API keys through a BYOK (Bring Your Own Key) configuration.
+
+The AI system should support multiple providers rather than being locked to one service.
+
+Supported providers
+
+1. OpenAI.
+2. Google Gemini.
+3. OpenRouter.
+4. Anthropic Claude.
+5. Custom OpenAI-compatible APIs.
+
+Provider support must account for each provider's actual API capabilities and tool-calling format.
+
+AI configuration
+
+Provide settings for:
+
+- API provider.
+- API key.
+- Model selection.
+- Custom endpoint where supported.
+- Connection testing.
+- Token and request limits where supported.
+- Provider-specific configuration.
+
+Do not assume every model supports the same capabilities.
+
+AI capabilities
+
+The AI should assist with:
+
+Code understanding
+
+- Explain Java.
+- Explain Kotlin.
+- Explain Smali.
+- Explain XML.
+- Explain AndroidManifest.xml.
+- Explain resource files.
+
+Code generation
+
+- Generate Java and Kotlin code.
+- Generate XML resources.
+- Generate Smali snippets.
+- Refactor existing code.
+- Suggest improvements.
+
+Project analysis
+
+- Inspect project structure.
+- Analyze AndroidManifest.xml.
+- Find references across files.
+- Identify suspicious or inconsistent configurations.
+- Analyze build errors.
+- Interpret crash logs.
+- Explain resource relationships.
+
+Editing assistance
+
+- Generate patches.
+- Modify selected files after approval.
+- Compare original and modified files.
+- Create backups.
+- Validate modifications.
+
+APK assistance
+
+- Explain APK structure.
+- Inspect resources.
+- Help diagnose packaging problems.
+- Assist with building and signing workflows.
+- Validate output files.
+
+Chat Mode and Agent Mode
+
+Provide two distinct operating modes.
+
+Chat Mode
+
+The AI answers questions and explains code or project structures without making changes.
+
+Agent Mode
+
+The AI can plan and perform approved operations through controlled internal tools.
+
+Example workflow:
+
+1. User asks the agent to find a particular resource reference.
+2. Agent searches the project.
+3. Agent examines relevant files.
+4. Agent explains its findings.
+5. Agent proposes a modification if necessary.
+6. User approves the modification.
+7. Agent applies the patch.
+8. Agent validates the result.
+
+Suggested architecture
+
+Provider layer
+
+- "ProviderManager"
+- "OpenAIProvider"
+- "GeminiProvider"
+- "OpenRouterProvider"
+- "AnthropicProvider"
+- "CustomProvider"
+
+Agent layer
+
+- "AgentEngine"
+- "ConversationManager"
+- "ContextManager"
+- "TaskPlanner"
+- "ToolCallingManager"
+- "ExecutionManager"
+
+Internal tools
+
+- "FileSearchTool"
+- "ReadFileTool"
+- "AnalyzeManifestTool"
+- "ReadResourcesTool"
+- "EditFileTool"
+- "GeneratePatchTool"
+- "ValidateProjectTool"
+
+Security layer
+
+- "APIKeyStorage"
+- "PermissionManager"
+- "ChangeApprovalManager"
+- "BackupManager"
+- "AuditLog"
+
+Adapt this architecture to the existing codebase instead of forcing an unnecessary rewrite.
+
+Security requirements
+
+- Store API keys securely using Android Keystore-backed encryption.
+- Never print API keys in logs.
+- Never include API keys in AI context.
+- Send only the project information required for a task.
+- Explain when project data leaves the device.
+- Require approval before file modifications.
+- Preserve original files through backups.
+- Never expose signing credentials or private keys to AI providers.
+- Restrict commands and tool access.
+- Maintain an understandable execution history.
+
+---
+
+7. Feature Five: Python and Native Binary Analysis Environment
+
+Objective
+
+Create an advanced analysis environment available exclusively to the APEX Studio AI Agent.
+
+The purpose is to allow the agent to inspect binary resources and native components that ordinary text-based analysis cannot properly understand.
+
+This is an agent capability, not a general-purpose Python terminal for users.
+
+Python integration
+
+Investigate embedded Python solutions such as Chaquopy.
+
+Before choosing a solution, verify:
+
+- Android compatibility.
+- Supported Python versions.
+- Native dependency compatibility.
+- APK size impact.
+- ABI requirements.
+- Maintenance status.
+
+Do not assume desktop Python libraries work on Android.
+
+Supported analysis targets
+
+Native libraries: ".so"
+
+The agent should be able to:
+
+- Identify ELF files.
+- Detect CPU architecture.
+- Inspect ELF headers.
+- Extract printable strings.
+- Inspect available symbol information.
+- Identify shared library dependencies.
+- Generate structured metadata reports.
+
+Binary files: ".bin", ".dat" and similar
+
+The agent should be able to:
+
+- Detect file signatures.
+- Identify possible formats.
+- Inspect metadata.
+- Extract printable strings.
+- Examine binary structure.
+- Identify unknown or unsupported formats.
+
+Do not assume every ".bin" file follows the same format.
+
+DEX files
+
+- Identify classes.
+- Inspect methods.
+- Extract package information.
+- Analyze references.
+- Report basic structural information.
+
+Android resources: ".arsc"
+
+- Inspect resource tables.
+- Identify resource IDs.
+- Extract resource metadata.
+- Explain resource relationships.
+
+WebAssembly: ".wasm"
+
+- Identify modules.
+- Inspect module sections.
+- Extract structural metadata.
+
+Protocol Buffers: ".proto" and related data
+
+- Inspect available schema information.
+- Explain message structures when schemas are available.
+
+Suggested architecture
+
+Create an analysis dispatcher with modular analyzers.
+
+- "AnalysisDispatcher"
+- "PythonRuntimeManager"
+- "NativeLibraryAnalyzer"
+- "BinaryAnalyzer"
+- "DexAnalyzer"
+- "ResourceTableAnalyzer"
+- "WasmAnalyzer"
+- "ProtoAnalyzer"
+- "AnalysisReport"
+
+The AI agent should select the appropriate analyzer based on file type and detected file signature.
+
+Analysis workflow
+
+1. Agent identifies a target file.
+2. Agent determines its actual format.
+3. Agent selects the appropriate analyzer.
+4. Analyzer processes the file in a restricted workspace.
+5. Analyzer returns structured results.
+6. Agent interprets the results.
+7. Agent presents a readable explanation.
+
+Important limitations
+
+- Stripped native libraries might not contain useful symbols.
+- Obfuscation can make code interpretation difficult.
+- Unknown binary formats require format-specific knowledge.
+- Encrypted resources cannot be meaningfully decoded without appropriate keys.
+- Large files need processing limits.
+- Some Python dependencies require Android-specific native builds.
+
+Execution security
+
+- Restrict Python execution to the AI analysis environment.
+- Use a controlled temporary workspace.
+- Limit execution time and memory consumption.
+- Prevent unrestricted filesystem access.
+- Do not expose signing credentials.
+- Do not allow arbitrary privileged operations.
+- Keep analysis read-only unless the user explicitly approves a separate modification operation.
+
+---
+
+8. Integration Between Features
+
+These features should work together.
+
+For example:
+
+A user opens an APK and asks:
+
+"Find all references to this resource ID and explain whether any native library uses related resources."
+
+The agent should be able to:
+
+1. Use the global search engine.
+2. Locate matching resource references.
+3. Read relevant XML and Smali files.
+4. Identify related native libraries.
+5. Use the native analysis environment when applicable.
+6. Combine the results.
+7. Explain the findings.
+8. Suggest a patch if needed.
+9. Wait for approval before modifying anything.
+
+The AI agent should act as an intelligent coordinator of APEX Studio's internal functionality.
+
+Avoid implementing separate tools that duplicate existing project capabilities.
+
+---
+
+9. Architecture and Performance
+
+The application should remain modular.
+
+Separate:
+
+- User interface.
+- APK parsing.
+- File management.
+- Resource rendering.
+- Search.
+- Application discovery.
+- AI provider integration.
+- Agent execution.
+- Python runtime.
+- Native analysis.
+
+Prioritize:
+
+- Background processing.
+- Coroutines or suitable asynchronous execution.
+- Memory-efficient file handling.
+- Cancellation support.
+- Clear error reporting.
+- Reusable components.
+- Testable interfaces.
+- Compatibility with supported Android versions.
+
+Avoid unnecessary background services and excessive resource consumption.
+
+---
+
+10. Testing Requirements
+
+Every feature must include appropriate tests.
+
+Resource Viewer
+
+- Valid files.
+- Corrupted files.
+- Unsupported formats.
+- Large files.
+- Memory cleanup.
+- Playback and rendering failures.
+
+Search Engine
+
+- Exact matches.
+- Partial matches.
+- Regex.
+- HEX patterns.
+- Large directories.
+- APK archives.
+- Cancellation.
+- Duplicate prevention.
+
+Smart Discovery
+
+- Exact matching.
+- Fuzzy matching.
+- Large application lists.
+- Split APKs.
+- Restricted package visibility.
+- Cache invalidation.
+
+AI Agent
+
+- Provider connectivity.
+- Invalid API keys.
+- Unsupported models.
+- Failed requests.
+- Context limits.
+- Tool execution.
+- Approval workflows.
+- Backup restoration.
+
+Python and Native Analysis
+
+- Valid ELF files.
+- Different CPU architectures.
+- Stripped libraries.
+- Corrupted binaries.
+- Unknown formats.
+- Large input files.
+- Execution timeouts.
+- Restricted workspace behavior.
+
+---
+
+11. Development Execution Strategy
+
+Do not attempt to implement every feature in one massive operation.
+
+Follow this sequence:
+
+Phase 1: Project inspection
+
+- Analyze the existing repository.
+- Document its architecture.
+- Identify reusable functionality.
+- Identify implementation risks.
+
+Phase 2: Resource Viewer
+
+- Implement file detection.
+- Build the viewer architecture.
+- Add format support.
+- Test performance.
+
+Phase 3: Advanced Search
+
+- Implement search providers.
+- Add filtering and search modes.
+- Build the results interface.
+- Test large projects.
+
+Phase 4: Smart APK Discovery
+
+- Improve discovery performance.
+- Implement ranking.
+- Add caching and filtering.
+
+Phase 5: AI Integration
+
+- Build provider adapters.
+- Implement Chat Mode.
+- Implement controlled Agent Mode.
+- Add approval and backup systems.
+
+Phase 6: Python and Native Analysis
+
+- Select a compatible runtime.
+- Implement analysis modules.
+- Integrate them with Agent Mode.
+- Add execution restrictions.
+
+Phase 7: Final integration
+
+- Test interactions between features.
+- Resolve regressions.
+- Optimize performance.
+- Verify Android compatibility.
+- Prepare release builds.
+
+---
+
+12. Your Responsibilities as the AI Development Agent
+
+You are expected to behave as an engineering agent, not a code generator that blindly produces files.
+
+For every development task:
+
+1. Understand the requested behavior.
+2. Inspect the relevant existing implementation.
+3. Identify dependencies and possible side effects.
+4. Propose an implementation plan.
+5. Make the smallest reasonable changes.
+6. Explain what changed.
+7. Run appropriate tests.
+8. Report failures honestly.
+9. Identify remaining limitations.
+10. Provide the exact files modified.
+
+Never invent existing classes, APIs, dependencies, or project functionality.
+
+If information is missing, inspect the source code first.
+
+If a requested feature conflicts with the existing architecture, explain the conflict and propose a practical solution.
+
+If a task is too large, divide it into smaller implementation stages.
+
+Your overall objective is to transform APK Explorer Editor into APEX Studio, a modular Android APK development, inspection, editing, and AI-assisted analysis environment while preserving the reliability of the original application.
+
+Start with Phase 1. Do not modify project files until you have completed the initial inspection and presented your findings and proposed implementation plan.

@@ -1,17 +1,17 @@
-# APK Explorer & Editor (AEE)
+# ApexStudio (ApS)
 
-![AEE](app/src/main/res/mipmap-xxxhdpi/ic_launcher.png?raw=true)
+![ApS](app/src/main/res/mipmap-xxxhdpi/ic_launcher.png?raw=true)
 
-[![](https://img.shields.io/badge/APK%20Explorer%20&%20Editor%20(AEE)-v0.36-green)](https://github.com/apk-editor/APK-Explorer-Editor/releases)
+[![](https://img.shields.io/badge/APK%20Explorer%20&%20Editor%20(ApS)-v0.36-green)](https://github.com/apk-editor/APK-Explorer-Editor/releases)
 ![](https://img.shields.io/github/downloads/apk-editor/APK-Explorer-Editor/total)
 ![](https://img.shields.io/github/languages/top/apk-editor/APK-Explorer-Editor)
 ![](https://img.shields.io/github/contributors/apk-editor/APK-Explorer-Editor)
 ![](https://img.shields.io/github/license/apk-editor/APK-Explorer-Editor)
 
-### APK Explorer & Editor, an open-source tool to explore the contents of an installed APK, is strictly made with an aim to inspect an installed APK file.
+### ApexStudio, an open-source tool to explore the contents of an installed APK, is strictly made with an aim to inspect an installed APK file.
 
 ## Features
-AEE currently supports the following tasks
+ApS currently supports the following tasks
 * Explore an installed application or APK file picked from the device storage and navigate through its contents.
 * Save/export individual resource files such as icon, fonts, graphics, binary XML files, etc to device storage.
 * Export and easily manage (install, share etc.) APK's/Split APK's into device storage.
@@ -21,18 +21,18 @@ AEE currently supports the following tasks
 * Assemble modified smali files into new classes (.dex).
 * Decode and view the contents of "resources.arsc".
 * Create signed APK's/App Bundles after the above-mentioned processes.
-* Resign APK's/bundles with AEE custom key.
+* Resign APK's/bundles with ApS custom key.
 * A lot more...
 
 ## Download
 [<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
-     alt="" height="80">](https://play.google.com/store/apps/details?id=com.apk.explorer)
+     alt="" height="80">](https://play.google.com/store/apps/details?id=com.shaheer.apexstudio)
 [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
                alt=""
-               height="80">](https://f-droid.org/packages/com.apk.editor/)
+               height="80">](https://f-droid.org/packages/com.shaheer.apexstudio/)
 [<img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png"
           alt=""
-          height="80">](https://apt.izzysoft.de/fdroid/index/apk/com.apk.editor)
+          height="80">](https://apt.izzysoft.de/fdroid/index/apk/com.shaheer.apexstudio)
 [<img src="https://i.ibb.co/q0mdc4Z/get-it-on-github.png"
                     alt="" height="80">](https://github.com/apk-editor/APK-Explorer-Editor/releases)
 
@@ -49,17 +49,17 @@ Please help me to translate this application via [POEditor](https://poeditor.com
 
 ## License
 
-    Copyright (C) 2021-2026 APK Explorer & Editor <apkeditor@protonmail.com>
+    Copyright (C) 2021-2026 ApexStudio <apexstudio@sanaullahshaheer.dpdns.org>
 
-    APK Explorer & Editor (AEE) is a free softwares: you can redistribute it and/or
+    ApexStudio (ApS) is a free softwares: you can redistribute it and/or
     modify it under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or (at
     your option) any later version.
 
-    APK Explorer & Editor is distributed in the hope that it will be useful, but
+    ApexStudio is distributed in the hope that it will be useful, but
     WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
     FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License
     for more details.
 
     You should have received a copy of the GNU General Public License along
-    with APK Explorer & Editor. If not, see <http://www.gnu.org/licenses/>.
+    with ApexStudio. If not, see <http://www.gnu.org/licenses/>.

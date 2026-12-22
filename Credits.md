@@ -1,5 +1,5 @@
 # Credits
-APK Explorer & Editor (AEE) is, and as always, an open-source project which is ready to accept contributions from the development community. The application gladly received contributions from a number of people from time to time, mostly with translations. This page provides an <i>incomplete</i> list of people who contributed to this project, directly or indirectly.
+ApexStudio (ApS) is, and as always, an open-source project which is ready to accept contributions from the development community. The application gladly received contributions from a number of people from time to time, mostly with translations. This page provides an <i>incomplete</i> list of people who contributed to this project, directly or indirectly.
 
 ## Code
 * [Grarak](https://github.com/Grarak/) - Kernel Adiutor

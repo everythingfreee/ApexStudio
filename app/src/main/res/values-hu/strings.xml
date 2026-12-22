@@ -10,9 +10,9 @@
     <string name="delete">"Töröl"</string>
     <string name="delete_question">"Törlöd ezt: %s?"</string>
     <string name="documentation">"Dokumentáció"</string>
-    <string name="documentation_summary">"Nézd meg az AEE dokumentációját"</string>
+    <string name="documentation_summary">"Nézd meg az ApS dokumentációját"</string>
     <string name="donations">"Támogatás"</string>
-    <string name="donations_summary">"Támogasd az AEE fejlesztését"</string>
+    <string name="donations_summary">"Támogasd az ApS fejlesztését"</string>
     <string name="export">"Exportálás"</string>
     <string name="export_question">"Exportálod az eszköz tárhelyére?"</string>
     <string name="export_complete_message">"A kiválasztott forrás sikeresen exportálva ide: '%s'!"</string>
@@ -22,15 +22,15 @@
     <string name="install_question">"Telepíted ezt: %s?"</string>
     <string name="installing">"%s telepítése…"</string>
     <string name="invite_friends">"Barátok meghívása"</string>
-    <string name="invite_friends_Summary">"Hívd meg barátaid az AEE kipróbálására"</string>
+    <string name="invite_friends_Summary">"Hívd meg barátaid az ApS kipróbálására"</string>
     <string name="last_modified">"Utolsó módosítás: %s"</string>
     <string name="open_as_text">"Megnyitás szövegként"</string>
     <string name="permission_denied_message">"A tárhely hozzáférés engedélye megtagadva"</string>
     <string name="preparing_apk">"%s APK előkészítése…"</string>
-    <string name="press_back">"Nyomd meg újra a Vissza gombot az APK Explorer bezárásához"</string>
+    <string name="press_back">"Nyomd meg újra a Vissza gombot az ApexStudio bezárásához"</string>
     <string name="projects">"Projektek"</string>
-    <string name="rate_us">"Az AEE értékelése"</string>
-    <string name="rate_us_Summary">"Tekintsd meg és értékeld az AEE-t a Google Playen"</string>
+    <string name="rate_us">"Az ApS értékelése"</string>
+    <string name="rate_us_Summary">"Tekintsd meg és értékeld az ApS-t a Google Playen"</string>
     <string name="replace">"Cserél"</string>
     <string name="replace_question">"%s cseréje"</string>
     <string name="report_issue">"Hibabejelentés"</string>
@@ -46,21 +46,21 @@
     <string name="signing">"'%s' aláírása…"</string>
     <string name="size">"Méret: %s"</string>
     <string name="source_code">"Forráskód"</string>
-    <string name="source_code_summary">"Ellenőrizd az AEE forráskódját"</string>
-    <string name="split_apk_installer">"AEE Felosztott APK Telepítő"</string>
+    <string name="source_code_summary">"Ellenőrizd az ApS forráskódját"</string>
+    <string name="split_apk_installer">"ApS Felosztott APK Telepítő"</string>
     <string name="support_group">"Támogató csoport"</string>
-    <string name="support_group_summary">"Csatlakozz az AEE támogató csoporthoz"</string>
+    <string name="support_group_summary">"Csatlakozz az ApS támogató csoporthoz"</string>
     <string name="system">"Rendszer"</string>
-    <string name="unknown_file_message">"Az AEE jelenleg nem kezeli a(z) '%s'-t. Ha ismered ezt a fájlformátumot, exportálhatod a fájlt az eszköz tárolójába és megpróbálhatod szerkeszteni egy támogatott külső alkalmazás segítségével. Másik lehetőségként megpróbálod megnyitni szöveges fájlként?"</string>
+    <string name="unknown_file_message">"Az ApS jelenleg nem kezeli a(z) '%s'-t. Ha ismered ezt a fájlformátumot, exportálhatod a fájlt az eszköz tárolójába és megpróbálhatod szerkeszteni egy támogatott külső alkalmazás segítségével. Másik lehetőségként megpróbálod megnyitni szöveges fájlként?"</string>
     <string name="unsupported_file">"Nem támogatott fájl"</string>
-    <string name="unsupported_file_arsc">"A 'resources.arsc' elemet választottad, amit sajnos az AEE nem tud elolvasni.
+    <string name="unsupported_file_arsc">"A 'resources.arsc' elemet választottad, amit sajnos az ApS nem tud elolvasni.
 
         Mi az resources.arsc?
         A resources.arsc egy bináris erőforrásfájl, amely egy alkalmazás konfiguráció-specifikus értékeit tartalmazza, például egész számokat, logikai értékeket és karakterláncokat, valamint hivatkozásokat összetettebb erőforrásokra, például UI-elrendezésekre.
 
         Hogyan kell olvasni a resources.arsc-t?
         Olyan eszközöket kell használni, mint az Apktool vagy az Android Asset Packaging Tool (AAPT) a resources.arsc fájl tartalmának ember által olvasható formátumba történő kinyomtatására."</string>
-    <string name="unsupported_file_dex">"Egy 'DEX' (.dex) fájlt választottál, amelyet sajnos az AEE nem tud olvasni.
+    <string name="unsupported_file_dex">"Egy 'DEX' (.dex) fájlt választottál, amelyet sajnos az ApS nem tud olvasni.
 
         Mi az a DEX fájl?
         A Dex fájlok kódját végső soron az Android Runtime hajtja végre.  Minden APK-nak rendelkeznie kell egy 'classes.dex' fájllal, amely hivatkozik az alkalmazáson belül használt osztályokra vagy metódusokra.  Lényegében a kódbázison belül használt bármely tevékenység, objektum, vagy töredék, bájtokká alakul egy Dex-fájlban, amely Android-alkalmazásként futtatható.
@@ -79,7 +79,7 @@
     <string name="signing_default">"Aláírás az alapértelmezett kulccsal"</string>
     <string name="signing_question">"Használd a '%s'-t újként"</string>
     <string name="signing_title">"APK Aláírás"</string>
-    <string name="apk_installer">"AEE APK Telepítő"</string>
+    <string name="apk_installer">"ApS APK Telepítő"</string>
     <string name="bundle_install_question">"Biztosan telepíted a(z) '%s' app csomagot?"</string>
     <string name="export_project_question">"Másolatot készítesz erről a projektmappáról az eszköz tárhelyére?"</string>
     <string name="export_project_replace">"'%s' már létezik. Ki akarod cserélni?"</string>
@@ -88,13 +88,13 @@
     <string name="exporting">"%s exportálása…"</string>
     <string name="got_it">"Megvan"</string>
     <string name="install_storage">"Telepítés a tárhelyről"</string>
-    <string name="installer_message">"Az AEE Felosztott APK telepítője kezeli a normál APK-kat, a felosztott APK-kat mint az 'xapk', 'apks' és 'apkm' alkalmazás csomagokat.  A telepítés elindításához egyszerűen válaszd ki a telepítőfájl(oka)t a következő képernyőn és kövesd a megjelenő utasításokat."</string>
+    <string name="installer_message">"Az ApS Felosztott APK telepítője kezeli a normál APK-kat, a felosztott APK-kat mint az 'xapk', 'apks' és 'apkm' alkalmazás csomagokat.  A telepítés elindításához egyszerűen válaszd ki a telepítőfájl(oka)t a következő képernyőn és kövesd a megjelenő utasításokat."</string>
     <string name="installation_cancel_message">"Biztosan megszakítod a telepítést?"</string>
     <string name="name_empty">"A név nem lehet üres. Megszakítás."</string>
     <string name="ok">"OK"</string>
     <string name="preparing_bundle_install">"'%s' előkészítése a telepítéshez…"</string>
     <string name="select_apk">"Felosztott APK'-k kiválasztása"</string>
-    <string name="signature_warning">"Fontos, hogy távolítsd el az alkalmazás régi verzióját (ha létezik) az AEE által aláírt APK/App csomag telepítése előtt, hogy elkerüld az aláírás eltéréséből adódó telepítési hibákat."</string>
+    <string name="signature_warning">"Fontos, hogy távolítsd el az alkalmazás régi verzióját (ha létezik) az ApS által aláírt APK/App csomag telepítése előtt, hogy elkerüld az aláírás eltéréséből adódó telepítési hibákat."</string>
     <string name="wrong_extension">"Válassz egy %s kiterjesztésű fájlt."</string>
     <string name="yes">"Igen"</string>
     <string name="apk_corrupted">"Az APK fájl(ok) sérültek. Megszakítás."</string>
@@ -110,7 +110,7 @@
     <string name="sort_by_id">"Csomag ID"</string>
     <string name="sort_order">"A-Z"</string>
     <string name="clear_cache">"Gyorsítótár törlése"</string>
-    <string name="clear_cache_summary">"Törölje az AEE belső beállításait"</string>
+    <string name="clear_cache_summary">"Törölje az ApS belső beállításait"</string>
     <string name="export_options">"Exportálásnál (APK'-k)"</string>
     <string name="installer_action">"Az APK'-k telepítésénél"</string>
     <string name="project_exist_action">"Egy projektből való kilépésnél"</string>
@@ -122,7 +122,7 @@
     <string name="sign_apk_default">"Alapértelmezett kulcs"</string>
     <string name="sign_apk_with">"APK'-k aláírása"</string>
     <string name="file_path_error">"Nem sikerült lekérni a fájl elérési útját a külső fájlkezelőből"</string>
-    <string name="text_editor">"AEE szövegszerkesztő"</string>
+    <string name="text_editor">"ApS szövegszerkesztő"</string>
     <string name="discard">"Elvet"</string>
     <string name="discard_message">"Elveted a fájlon végrehajtott módosításokat?"</string>
     <string name="language">"Nyelv"</string>
@@ -212,7 +212,7 @@
     <string name="sort_files">"Fájlok rendezése"</string>
     <string name="sort_time">"A régitől az újig"</string>
     <string name="x509_certificate_invalid">"A kiválasztott X509 tanúsítvány érvénytelen!"</string>
-    <string name="x509_certificate_requirement_message">"Az APK-k egyéni kulccsal történő aláírásához az AEE-nek szüksége van ugyanabból a pk8 privát kulcsból exportált X509 tanúsítványra is. További információért olvasd el a dokumentációt."</string>
+    <string name="x509_certificate_requirement_message">"Az APK-k egyéni kulccsal történő aláírásához az ApS-nek szüksége van ugyanabból a pk8 privát kulcsból exportált X509 tanúsítványra is. További információért olvasd el a dokumentációt."</string>
     <string name="res_add_new">"Új érték hozzáadása"</string>
     <string name="res_choose_new">"„%s” számára válasszon új értéket"</string>
     <string name="xml_editor_res_title">"Módosítsa ezt az erőforrást:"</string>

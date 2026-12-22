@@ -14,7 +14,7 @@ import com.google.android.material.button.MaterialButton;
 import java.util.List;
 
 /*
- * Created by APK Explorer & Editor <apkeditor@protonmail.com> on July 13, 2026
+ * Created by ApexStudio <apexstudio@sanaullahshaheer.dpdns.org> on July 13, 2026
  */
 public class NavViewAdapter extends RecyclerView.Adapter<NavViewAdapter.ViewHolder> {
 

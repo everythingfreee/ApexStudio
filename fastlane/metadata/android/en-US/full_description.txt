@@ -1,4 +1,4 @@
-<b>APK Explorer & Editor</b> (AEE) includes a set of open-source tools mainly designed to explore the contents of an installed application on an Android device. Additionally, AEE offers a feature-rich APK/Split APK's/App bundle installer which allows users to pick and install files from device storage. <i>Please Note</i>: This is the full version of AEE. The Google Play version lacks editing capabilities as well as features such as APK/App Bundle signing.
+<b>ApexStudio</b> (ApS) includes a set of open-source tools mainly designed to explore the contents of an installed application on an Android device. Additionally, ApS offers a feature-rich APK/Split APK's/App bundle installer which allows users to pick and install files from device storage. <i>Please Note</i>: This is the full version of ApS. The Google Play version lacks editing capabilities as well as features such as APK/App Bundle signing.
 
 <b>Features</b>
 
@@ -15,7 +15,7 @@
 * Assemble modified smali files into new classes (.dex).
 * Decode and view the contents of "resources.arsc".
 * Create signed APK's/App Bundles after the above-mentioned processes.
-* Resign APK's/bundles with AEE custom key.
+* Resign APK's/bundles with ApS custom key.
 * Elegantly designed user interface with an auto-dark/light theme.
 * A lot more.
 

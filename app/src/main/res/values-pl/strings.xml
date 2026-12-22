@@ -10,9 +10,9 @@
     <string name="delete">"Usuwać"</string>
     <string name="delete_question">"Usunąć %s?"</string>
     <string name="documentation">"Dokumentacja"</string>
-    <string name="documentation_summary">"Sprawdź dokumentację AEE"</string>
+    <string name="documentation_summary">"Sprawdź dokumentację ApS"</string>
     <string name="donations">"Darowizny"</string>
-    <string name="donations_summary">"Wspieraj rozwój AEE"</string>
+    <string name="donations_summary">"Wspieraj rozwój ApS"</string>
     <string name="export">"Eksport"</string>
     <string name="export_question">"Eksportować do pamięci urządzenia?"</string>
     <string name="export_complete_message">"Wybrany zasób został pomyślnie wyeksportowany do '%s'"</string>
@@ -22,15 +22,15 @@
     <string name="install_question">"Zainstalować %s?"</string>
     <string name="installing">"Instalowanie %s…"</string>
     <string name="invite_friends">"Zaproś znajomych"</string>
-    <string name="invite_friends_Summary">"Zaproś znajomych do wypróbowania AEE"</string>
+    <string name="invite_friends_Summary">"Zaproś znajomych do wypróbowania ApS"</string>
     <string name="last_modified">"Ostatnia modyfikacja: %s"</string>
     <string name="open_as_text">"Otwórz jako tekst"</string>
     <string name="permission_denied_message">"Odmowa dostępu do pamięci urządzenia"</string>
     <string name="preparing_apk">"Przygotowywanie %s APK…"</string>
     <string name="press_back">"Naciśnij przycisk Wstecz ponownie, aby zamknąć Eksplorator APK"</string>
     <string name="projects">"Projektowanie"</string>
-    <string name="rate_us">"Oceń AEE"</string>
-    <string name="rate_us_Summary">"Oceń lub/i napisz recenzję AEE w Google Play"</string>
+    <string name="rate_us">"Oceń ApS"</string>
+    <string name="rate_us_Summary">"Oceń lub/i napisz recenzję ApS w Google Play"</string>
     <string name="replace">"Zastępować"</string>
     <string name="replace_question">"Zamień %s na"</string>
     <string name="report_issue">"Zgłoś problem"</string>
@@ -46,21 +46,21 @@
     <string name="signing">"Podpisywanie '%s'…"</string>
     <string name="size">"Rozmiar: %s"</string>
     <string name="source_code">"Kod źródłowy"</string>
-    <string name="source_code_summary">"Sprawdź kod źródłowy AEE"</string>
-    <string name="split_apk_installer">"Instalator AEE Split APK"</string>
+    <string name="source_code_summary">"Sprawdź kod źródłowy ApS"</string>
+    <string name="split_apk_installer">"Instalator ApS Split APK"</string>
     <string name="support_group">"Grupa wsparcia"</string>
-    <string name="support_group_summary">"Dołącz do grupy wsparcia AEE"</string>
+    <string name="support_group_summary">"Dołącz do grupy wsparcia ApS"</string>
     <string name="system">"System"</string>
-    <string name="unknown_file_message">"AEE nie obsługuje obecnie '%s'. Jeśli znasz ten format pliku, możesz wyeksportować ten plik do pamięci urządzenia i spróbować edytować go za pomocą obsługiwanej aplikacji innej firmy. Alternatywnie, możesz spróbować otworzyć go jako plik tekstowy?"</string>
+    <string name="unknown_file_message">"ApS nie obsługuje obecnie '%s'. Jeśli znasz ten format pliku, możesz wyeksportować ten plik do pamięci urządzenia i spróbować edytować go za pomocą obsługiwanej aplikacji innej firmy. Alternatywnie, możesz spróbować otworzyć go jako plik tekstowy?"</string>
     <string name="unsupported_file">"Nieobsługiwany plik"</string>
-    <string name="unsupported_file_arsc">"Wybrano plik 'resources.arsc', którego niestety AEE nie jest w stanie odczytać.
+    <string name="unsupported_file_arsc">"Wybrano plik 'resources.arsc', którego niestety ApS nie jest w stanie odczytać.
 
         Czym jest plik resources.arsc?
         resources.arsc to binarny plik zasobów zawierający wartości specyficzne dla konfiguracji aplikacji, takie jak liczby całkowite, wartości logiczne i ciągi znaków, a także odwołania do bardziej złożonych zasobów, takich jak układy interfejsu użytkownika.
 
         Jak odczytać plik resources.arsc?
         Do wydrukowania zawartości pliku resources.arsc w formacie czytelnym dla człowieka należy użyć narzędzi takich jak Apktool lub Android Asset Packaging Tool (AAPT)."</string>
-    <string name="unsupported_file_dex">"Wybrano plik „DEX” (.dex), którego AEE niestety nie jest w stanie odczytać.
+    <string name="unsupported_file_dex">"Wybrano plik „DEX” (.dex), którego ApS niestety nie jest w stanie odczytać.
 
         Czym jest plik DEX?
         Plik Dex zawiera kod, który jest ostatecznie wykonywany przez środowisko wykonawcze Androida. Każdy plik APK powinien mieć plik „classes.dex”, który odwołuje się do klas lub metod używanych w aplikacji. Zasadniczo każda aktywność, obiekt lub fragment używany w bazie kodu zostanie przekształcony w bajty w pliku Dex, który można uruchomić jako aplikację Androida.
@@ -79,7 +79,7 @@
     <string name="signing_default">"Podpisz kluczem domyślnym"</string>
     <string name="signing_question">"Użyj '%s' jako nowego"</string>
     <string name="signing_title">"Podpisywanie APK"</string>
-    <string name="apk_installer">"Instalator AEE APK"</string>
+    <string name="apk_installer">"Instalator ApS APK"</string>
     <string name="bundle_install_question">"Czy na pewno chcesz zainstalować pakiet aplikacji '%s'?"</string>
     <string name="export_project_question">"Czy utworzyć kopię tego folderu projektu w pamięci urządzenia?"</string>
     <string name="export_project_replace">"'%s' już istnieje. Czy chcesz go zastąpić?"</string>
@@ -88,13 +88,13 @@
     <string name="exporting">"Eksportowanie %s…"</string>
     <string name="got_it">"Zrozumiałem"</string>
     <string name="install_storage">"Zainstaluj z pamięci masowej"</string>
-    <string name="installer_message">"Instalator AEE Split APK obsłuży zwykłe APK, podzielone APK, a także pakiety aplikacji 'xapk', 'apks' i 'apkm'. Aby zainicjować instalację, po prostu wybierz plik(i) instalacyjny(e) z następnego ekranu i postępuj zgodnie z instrukcjami wyświetlanymi na ekranie."</string>
+    <string name="installer_message">"Instalator ApS Split APK obsłuży zwykłe APK, podzielone APK, a także pakiety aplikacji 'xapk', 'apks' i 'apkm'. Aby zainicjować instalację, po prostu wybierz plik(i) instalacyjny(e) z następnego ekranu i postępuj zgodnie z instrukcjami wyświetlanymi na ekranie."</string>
     <string name="installation_cancel_message">"Czy na pewno chcesz anulować instalację?"</string>
     <string name="name_empty">"Nazwa nie powinna być pusta. Przerywanie…"</string>
     <string name="ok">"OK"</string>
     <string name="preparing_bundle_install">"Przygotowywanie '%s' do instalacji…"</string>
     <string name="select_apk">"Wybierz opcję Podziel APK"</string>
-    <string name="signature_warning">"Ważne jest, aby odinstalować starą wersję aplikacji (jeśli istnieje) przed zainstalowaniem pakietu APK/aplikacji podpisanego przy użyciu protokołu AEE, aby uniknąć niepowodzenia instalacji z powodu niezgodności podpisów."</string>
+    <string name="signature_warning">"Ważne jest, aby odinstalować starą wersję aplikacji (jeśli istnieje) przed zainstalowaniem pakietu APK/aplikacji podpisanego przy użyciu protokołu ApS, aby uniknąć niepowodzenia instalacji z powodu niezgodności podpisów."</string>
     <string name="wrong_extension">"Proszę wybrać plik z rozszerzeniem %s."</string>
     <string name="yes">"Tak"</string>
     <string name="apk_corrupted">"Plik(i) APK są uszkodzone. Przerywanie…"</string>
@@ -110,7 +110,7 @@
     <string name="sort_by_id">"Identyfikator pakietu"</string>
     <string name="sort_order">"Od A do Z"</string>
     <string name="clear_cache">"Wyczyść pamięć podręczną"</string>
-    <string name="clear_cache_summary">"Usuń wewnętrzne ustawienia AEE"</string>
+    <string name="clear_cache_summary">"Usuń wewnętrzne ustawienia ApS"</string>
     <string name="export_options">"O eksporcie (APK)"</string>
     <string name="installer_action">"O instalowaniu APK"</string>
     <string name="project_exist_action">"O wyjściu z projektu"</string>
@@ -122,7 +122,7 @@
     <string name="sign_apk_default">"Klucz domyślny"</string>
     <string name="sign_apk_with">"Podpisz APK za pomocą"</string>
     <string name="file_path_error">"Nie udało się pobrać ścieżki pliku z zewnętrznego Menedżera plików"</string>
-    <string name="text_editor">"Edytor tekstu AEE"</string>
+    <string name="text_editor">"Edytor tekstu ApS"</string>
     <string name="discard">"Wyrzucać"</string>
     <string name="discard_message">"Czy odrzucić zmiany wprowadzone w tym pliku?"</string>
     <string name="language">"Język"</string>
@@ -212,5 +212,5 @@
     <string name="sort_files">"Sortuj pliki"</string>
     <string name="sort_time">"Stary do Nowego"</string>
     <string name="x509_certificate_invalid">"Wybrany certyfikat X509 jest nieprawidłowy!"</string>
-    <string name="x509_certificate_requirement_message">"Aby podpisać APK niestandardowym kluczem, AEE wymaga również certyfikatu X509Certificate wyeksportowanego z tego samego klucza prywatnego pk8. Więcej informacji można znaleźć na stronie Dokumentacja."</string>
+    <string name="x509_certificate_requirement_message">"Aby podpisać APK niestandardowym kluczem, ApS wymaga również certyfikatu X509Certificate wyeksportowanego z tego samego klucza prywatnego pk8. Więcej informacji można znaleźć na stronie Dokumentacja."</string>
 </resources>

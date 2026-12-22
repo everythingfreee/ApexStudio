@@ -1,0 +1,75 @@
+package com.shaheer.apexstudio;
+
+import android.content.Intent;
+import android.os.Bundle;
+
+import com.shaheer.apexstudio.activities.BaseActivity;
+import com.shaheer.apexstudio.activities.SettingsActivity;
+import com.shaheer.apexstudio.activities.StartActivity;
+import com.shaheer.apexstudio.fragments.AboutFragment;
+import com.shaheer.apexstudio.fragments.ExportedAppsFragment;
+import com.shaheer.apexstudio.fragments.InstalledAppsFragment;
+import com.shaheer.apexstudio.fragments.ProjectsFragment;
+import com.shaheer.apexstudio.utils.AppSettings;
+
+import java.util.List;
+import java.util.concurrent.CopyOnWriteArrayList;
+
+import in.sunilpaulmathew.crashreporter.Utils.CrashReporter;
+import in.sunilpaulmathew.sCommon.CommonUtils.sCommonUtils;
+import in.sunilpaulmathew.sCommon.ThemeUtils.sThemeUtils;
+import navView.NavView;
+import navView.serializables.NavViewEntry;
+
+/*
+ * Created by ApexStudio <apexstudio@sanaullahshaheer.dpdns.org> on March 04, 2021
+ */
+public class MainActivity extends BaseActivity {
+
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main, R.id.layout_root);
+        
+        // Initialize App Theme & Language
+        sThemeUtils.initializeAppTheme(this);
+        AppSettings.initializeAppLanguage(this);
+
+        new CrashReporter("E-Mail: apexstudio@sanaullahshaheer.dpdns.org", this).initialize();
+
+        NavView mNavView = findViewById(R.id.nav_view);
+
+        if (!sCommonUtils.getBoolean("welcome_message", false, this)) {
+            Intent intent = new Intent(this, StartActivity.class);
+            startActivity(intent);
+            finish();
+            return;
+        }
+
+        List<NavViewEntry> data = new CopyOnWriteArrayList<>();
+        data.add(new NavViewEntry(InstalledAppsFragment::new, R.drawable.ic_apps, getString(R.string.apps)));
+        data.add(new NavViewEntry(ProjectsFragment::new, R.drawable.ic_projects, getString(R.string.projects)));
+        data.add(new NavViewEntry(ExportedAppsFragment::new, R.drawable.ic_android_app, getString(R.string.apks)));
+        data.add(new NavViewEntry(AboutFragment::new, R.drawable.ic_about, getString(R.string.about)));
+
+        mNavView.setNavigationItems(data);
+
+        mNavView.setOnItemSelectedListener((fragment, position) -> getSupportFragmentManager()
+                .beginTransaction()
+                .replace(R.id.fragment_container, fragment)
+                .commit()
+        );
+
+        mNavView.setOnMenuButtonClicked(R.drawable.ic_settings, () -> {
+            Intent settings = new Intent(this, SettingsActivity.class);
+            startActivity(settings);
+        });
+
+        if (savedInstanceState == null) {
+            getSupportFragmentManager().beginTransaction().replace(R.id.fragment_container,
+                    new InstalledAppsFragment()).commit();
+        }
+    }
+
+}

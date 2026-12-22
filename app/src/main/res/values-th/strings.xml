@@ -10,9 +10,9 @@
     <string name="delete">"ลบ"</string>
     <string name="delete_question">"ลบ %s?"</string>
     <string name="documentation">"เอกสาร"</string>
-    <string name="documentation_summary">"ตรวจเอกสาร AEE "</string>
+    <string name="documentation_summary">"ตรวจเอกสาร ApS "</string>
     <string name="donations">"การบริจาค"</string>
-    <string name="donations_summary">"รองรับการพัฒนา AEE"</string>
+    <string name="donations_summary">"รองรับการพัฒนา ApS"</string>
     <string name="export">"ส่งออก"</string>
     <string name="export_question">"ส่งออกไปยังที่เก็บข้อมูลอุปกรณ์ไหม"</string>
     <string name="export_complete_message">"ทรัพยากรที่เลือกส่งออกไปยัง '%s' สำเร็จแล้ว"</string>
@@ -22,15 +22,15 @@
     <string name="install_question">"ติดตั้ง %s?"</string>
     <string name="installing">"กำลังติดตั้ง %s…"</string>
     <string name="invite_friends">"เชิญเพื่อน ๆ"</string>
-    <string name="invite_friends_Summary">"ชวนเพื่อนมาลองใช้ AEE"</string>
+    <string name="invite_friends_Summary">"ชวนเพื่อนมาลองใช้ ApS"</string>
     <string name="last_modified">"แก้ไขล่าสุด: %s"</string>
     <string name="open_as_text">"เปิดเป็นข้อความ"</string>
     <string name="permission_denied_message">"สิทธิ์ถูกปฏิเสธสำหรับการเข้าถึงที่เก็บข้อมูลอุปกรณ์"</string>
     <string name="preparing_apk">"กำลังเตรียม %s APK…"</string>
-    <string name="press_back">"กดปุ่มย้อนกลับอีกครั้งเพื่อปิด APK Explorer"</string>
+    <string name="press_back">"กดปุ่มย้อนกลับอีกครั้งเพื่อปิด ApexStudio"</string>
     <string name="projects">"โครงการ"</string>
-    <string name="rate_us">"ให้คะแนน AEE"</string>
-    <string name="rate_us_Summary">"ให้คะแนนหรือ/และรีวิว AEE ใน Google Play"</string>
+    <string name="rate_us">"ให้คะแนน ApS"</string>
+    <string name="rate_us_Summary">"ให้คะแนนหรือ/และรีวิว ApS ใน Google Play"</string>
     <string name="replace">"แทนที่"</string>
     <string name="replace_question">"แทนที่ %s ด้วย"</string>
     <string name="report_issue">"รายงานปัญหา"</string>
@@ -46,21 +46,21 @@
     <string name="signing">"กำลังเซ็นชื่อ '%s'…"</string>
     <string name="size">"ขนาด: %s"</string>
     <string name="source_code">"รหัสแหล่งที่มา"</string>
-    <string name="source_code_summary">"ตรวจสอบซอร์สโค้ดของ AEE"</string>
-    <string name="split_apk_installer">"โปรแกรมติดตั้ง AEE Split APK"</string>
+    <string name="source_code_summary">"ตรวจสอบซอร์สโค้ดของ ApS"</string>
+    <string name="split_apk_installer">"โปรแกรมติดตั้ง ApS Split APK"</string>
     <string name="support_group">"กลุ่มสนับสนุน"</string>
-    <string name="support_group_summary">"เข้าร่วมกลุ่มสนับสนุน AEE"</string>
+    <string name="support_group_summary">"เข้าร่วมกลุ่มสนับสนุน ApS"</string>
     <string name="system">"ระบบ"</string>
-    <string name="unknown_file_message">"AEE ไม่รองรับ '%s' ในขณะนี้ หากคุณทราบรูปแบบไฟล์นี้ คุณอาจส่งออกไฟล์นี้ไปยังที่เก็บข้อมูลอุปกรณ์และลองแก้ไขโดยใช้แอปพลิเคชันของบุคคลที่สามที่รองรับ หรือคุณอาจลองเปิดเป็นไฟล์ข้อความ?"</string>
+    <string name="unknown_file_message">"ApS ไม่รองรับ '%s' ในขณะนี้ หากคุณทราบรูปแบบไฟล์นี้ คุณอาจส่งออกไฟล์นี้ไปยังที่เก็บข้อมูลอุปกรณ์และลองแก้ไขโดยใช้แอปพลิเคชันของบุคคลที่สามที่รองรับ หรือคุณอาจลองเปิดเป็นไฟล์ข้อความ?"</string>
     <string name="unsupported_file">"ไฟล์ที่ไม่รองรับ"</string>
-    <string name="unsupported_file_arsc">"คุณได้รับเลือก 'resources.arsc' ซึ่ง AEE ไม่สามารถอ่านได้
+    <string name="unsupported_file_arsc">"คุณได้รับเลือก 'resources.arsc' ซึ่ง ApS ไม่สามารถอ่านได้
 
         Resource.arsc คืออะไร
         Resource.arsc เป็นไฟล์ทรัพยากรไบนารีที่มีค่าเฉพาะการกำหนดค่าของแอปพลิเคชัน เช่น จำนวนเต็ม บูลีน และสตริง รวมถึงการอ้างอิงไปยังทรัพยากรที่ซับซ้อนมากขึ้น เช่น เค้าโครง UI
 
         จะอ่าน Resources.arsc ได้อย่างไร?
         เครื่องมือต่างๆ เช่น Apktool หรือ Android Asset Packaging Tool (AAPT) จะต้องใช้เพื่อพิมพ์เนื้อหาของ Resources.arsc ในรูปแบบที่มนุษย์อ่านได้"</string>
-    <string name="unsupported_file_dex">"คุณได้รับเลือกไฟล์ 'DEX' (.dex) ซึ่ง AEE ไม่สามารถอ่านได้
+    <string name="unsupported_file_dex">"คุณได้รับเลือกไฟล์ 'DEX' (.dex) ซึ่ง ApS ไม่สามารถอ่านได้
 
         ไฟล์ DEX คืออะไร??
         ไฟล์ Dex มีรหัสที่รันไทม์ Android ในที่สุด APK ทุกอันควรมีไฟล์ 'classes.dex' ซึ่งอ้างอิงคลาสหรือเมธอดใดๆ ที่ใช้ภายในแอป โดยพื้นฐานแล้ว กิจกรรม ออบเจกต์ หรือแฟรกเมนต์ใดๆ ที่ใช้ภายในโค้ดเบสจะถูกแปลงเป็นไบต์ภายในไฟล์ Dex ที่สามารถเรียกใช้เป็นแอป Android ได้
@@ -79,7 +79,7 @@
     <string name="signing_default">"ลงชื่อเข้าใช้ด้วยคีย์เริ่มต้น"</string>
     <string name="signing_question">"ใช้ '%s' เป็นชื่อใหม่"</string>
     <string name="signing_title">"การลงชื่อ APK"</string>
-    <string name="apk_installer">"โปรแกรมติดตั้ง AEE APK"</string>
+    <string name="apk_installer">"โปรแกรมติดตั้ง ApS APK"</string>
     <string name="bundle_install_question">"คุณแน่ใจหรือไม่ว่าจะติดตั้ง App Bundle '%s'"</string>
     <string name="export_project_question">"ทำสำเนาโฟลเดอร์โปรเจ็กต์นี้ลงในที่เก็บข้อมูลอุปกรณ์ไหม"</string>
     <string name="export_project_replace">"'%s' มีอยู่แล้ว คุณต้องการแทนที่หรือไม่"</string>
@@ -88,13 +88,13 @@
     <string name="exporting">"กำลังส่งออก %s…"</string>
     <string name="got_it">"เข้าใจแล้ว"</string>
     <string name="install_storage">"ติดตั้งจากที่เก็บข้อมูล"</string>
-    <string name="installer_message">"โปรแกรมติดตั้ง AEE Split APK จะจัดการ APK ปกติ, แยก APK รวมถึงชุดแอป 'xapk', 'apks' และ 'apkm' เพื่อเริ่มต้นการติดตั้ง เพียงเลือกไฟล์การติดตั้งจากหน้าจอถัดไปและทำตามคำแนะนำบนหน้าจอ"</string>
+    <string name="installer_message">"โปรแกรมติดตั้ง ApS Split APK จะจัดการ APK ปกติ, แยก APK รวมถึงชุดแอป 'xapk', 'apks' และ 'apkm' เพื่อเริ่มต้นการติดตั้ง เพียงเลือกไฟล์การติดตั้งจากหน้าจอถัดไปและทำตามคำแนะนำบนหน้าจอ"</string>
     <string name="installation_cancel_message">"คุณแน่ใจหรือที่จะยกเลิกการติดตั้ง?"</string>
     <string name="name_empty">"ชื่อต้องไม่ว่างเปล่า กำลังยกเลิก…"</string>
     <string name="ok">"ตกลง"</string>
     <string name="preparing_bundle_install">"กำลังเตรียม '%s' สำหรับการติดตั้ง…"</string>
     <string name="select_apk">"เลือก Split APK"</string>
-    <string name="signature_warning">"สิ่งสำคัญคือต้องถอนการติดตั้งแอปเวอร์ชันเก่า (ถ้ามี) ก่อนติดตั้งชุด APK/แอปที่ลงชื่อ AEE เพื่อหลีกเลี่ยงความล้มเหลวในการติดตั้งเนื่องจากลายเซ็นไม่ตรงกัน"</string>
+    <string name="signature_warning">"สิ่งสำคัญคือต้องถอนการติดตั้งแอปเวอร์ชันเก่า (ถ้ามี) ก่อนติดตั้งชุด APK/แอปที่ลงชื่อ ApS เพื่อหลีกเลี่ยงความล้มเหลวในการติดตั้งเนื่องจากลายเซ็นไม่ตรงกัน"</string>
     <string name="wrong_extension">"โปรดเลือกไฟล์ที่มีนามสกุล %s"</string>
     <string name="yes">"ใช่"</string>
     <string name="apk_corrupted">"ไฟล์ APK เสียหาย กำลังยกเลิก…"</string>
@@ -110,7 +110,7 @@
     <string name="sort_by_id">"รหัสแพ็คเกจ"</string>
     <string name="sort_order">"ก-ฮ"</string>
     <string name="clear_cache">"ล้างแคช"</string>
-    <string name="clear_cache_summary">"ลบการตั้งค่าภายในของ AEE"</string>
+    <string name="clear_cache_summary">"ลบการตั้งค่าภายในของ ApS"</string>
     <string name="export_options">"ในการส่งออก (APK)"</string>
     <string name="installer_action">"ในการติดตั้ง APK"</string>
     <string name="project_exist_action">"เมื่อออกจากโครงการ"</string>
@@ -122,7 +122,7 @@
     <string name="sign_apk_default">"คีย์เริ่มต้น"</string>
     <string name="sign_apk_with">"ลงชื่อ APK ด้วย"</string>
     <string name="file_path_error">"ไม่สามารถรับเส้นทางไฟล์จากตัวจัดการไฟล์ภายนอก"</string>
-    <string name="text_editor">"โปรแกรมแก้ไขข้อความ AEE"</string>
+    <string name="text_editor">"โปรแกรมแก้ไขข้อความ ApS"</string>
     <string name="discard">"ทิ้ง"</string>
     <string name="discard_message">"ละทิ้งการเปลี่ยนแปลงที่ทำในไฟล์นี้ไหม"</string>
     <string name="language">"ภาษา"</string>

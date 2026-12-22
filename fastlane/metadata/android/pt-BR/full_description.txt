@@ -1,4 +1,4 @@
-<b>APK Explorador & Editor</b> (AEE) inclui um conjunto de ferramentas de software livre usado principalmente para explorar o conteúdo de aplicativos instalados nos dispositivos de Android. Além disso, o AEE oferece um instalador de APKs/pacotes divididos que permite ao usuário escolher e instalar os arquivos do armazenamento. <i>Por favor, considere que</i>: esta é a versão completa do AEE. A versão do Google Play não possui recursos de edição nem a funcionalidade de assinaturas do APK/Pacote de Apps.
+<b>APK Explorador & Editor</b> (ApS) inclui um conjunto de ferramentas de software livre usado principalmente para explorar o conteúdo de aplicativos instalados nos dispositivos de Android. Além disso, o ApS oferece um instalador de APKs/pacotes divididos que permite ao usuário escolher e instalar os arquivos do armazenamento. <i>Por favor, considere que</i>: esta é a versão completa do ApS. A versão do Google Play não possui recursos de edição nem a funcionalidade de assinaturas do APK/Pacote de Apps.
 
 
 <b>Funcionalidades</b>
@@ -14,7 +14,7 @@
 * Fornece possibilidade de editar arquivos XML de texto/binário usando um editor de texto próprio (desabilitado por padrão no menu em <b>Configurações</b>).
 * Exclua ou substitua os recursos.
 * Crie APK/Pacotes de Apps assinados após os processos acima mencionados.
-* Reassinar APKs/Pacotes com a chave personalizada do AEE.
+* Reassinar APKs/Pacotes com a chave personalizada do ApS.
 * Interface de usuário lindamente desenvolvida com um tema escuro e claro.
 * E muito mais.
 
