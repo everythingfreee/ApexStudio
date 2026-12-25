@@ -22,3 +22,14 @@
 
 -keep class com.apk.axml.** { *; }
 -keep class com.android.apksig.** { *; }
+
+-keep class com.google.ai.edge.litertlm.Conversation$JniMessageCallbackImpl {
+    public void onMessage(java.lang.String);
+    public void onDone(java.lang.String);
+    public void onError(int, java.lang.String);
+}
+-keep interface com.google.ai.edge.litertlm.LiteRtLmJni$JniMessageCallback {
+    public void onMessage(java.lang.String);
+    public void onDone(java.lang.String);
+    public void onError(int, java.lang.String);
+}
